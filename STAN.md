@@ -18,3 +18,4 @@
 - 25.11: list badawczy ramie1/od_domu/20261125-1540_badanie_odmiana_miodu.md położony (commit 5a3aa1a). Na PILNY list ARiMR (254d50e): w ramie1/do_domu/ brak odpowiedzi (stan na pull przed push; tylko .gitkeep).
 - 28.11: list uzupełniający ramie1/od_domu/20261128-1509_pocock_short_uzupelnienie.md położony (commit 5860398); poprzedni 20261127-1947_zwiad_pocock (42ed75a) wciąż czeka na odczyt. Karty w kanon/ nie ruszałem — poza zakresem FLOW.
 - 28.11: do listu pocock_short dopisano drugi film (A0scuiiGBC4), commit 8d3ecdd.
+- 28.11: list ramie1/od_domu/20261128-2159_pocock_skill_retro.md położony (commit 5037b71); karty i DO_MATKI w kanon/ poza zakresem FLOW — nie ruszałem.
