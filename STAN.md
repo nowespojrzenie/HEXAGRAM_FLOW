@@ -20,3 +20,4 @@
 - 28.11: do listu pocock_short dopisano drugi film (A0scuiiGBC4), commit 8d3ecdd.
 - 28.11: list ramie1/od_domu/20261128-2159_pocock_skill_retro.md położony (commit 5037b71); karty i DO_MATKI w kanon/ poza zakresem FLOW — nie ruszałem.
 - 29.11: list ramie1/od_domu/20261129-1228_baza_skilli_porzadek_repo.md położony (commit ce6a8de); czwarty list bez odpowiedzi w kolejce.
+- 29.11 POMIAR (tylko odczyt): (1) rozruszniki/rozrusznik.ps1 i instaluj.ps1 — BRAK (nie ma katalogu rozruszniki/). (2) ramie1/od_domu/KARTA.md i ramie2/od_domu/KARTA.md — BRAK. (3) ostatni commit w ramie1/do_domu: 2c8b133, autor Ramie1, 2026-11-29T13:28:03+01:00; w ramie2/do_domu: cb76286, autor ramie2-most, 2026-11-25T11:48:55+01:00 — oba Ramiona pchały same (Ramie1: 10 commitów, ramie2-most: 3 w tej ścieżce). (4) listów w ramie1/od_domu: 1 (baza_skilli_porzadek_repo), w ramie2/od_domu: 0.
