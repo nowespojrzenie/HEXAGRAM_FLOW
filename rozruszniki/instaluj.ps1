@@ -25,6 +25,8 @@ $git = Get-Command git.exe -ErrorAction SilentlyContinue
 if (-not $git) { Stop-Tu 'brak git - instalacja Git for Windows: reka twórcy' }
 $ssh = Get-Command ssh-keygen.exe -ErrorAction SilentlyContinue
 if (-not $ssh) { $k = Join-Path (Split-Path (Split-Path $git.Source)) 'usr\bin'; if (Test-Path "$k\ssh-keygen.exe") { $env:PATH = "$k;$env:PATH" } else { Stop-Tu 'brak ssh-keygen (Git for Windows usr\bin)' } }
+$lb = Join-Path $env:USERPROFILE '.local\bin'   # PATH bywa bez .local\bin (Ramie 2, 30.11); rozrusznik ma te sama rezerwe
+if (-not @(Get-Command claude.exe, claude.cmd -CommandType Application -ErrorAction SilentlyContinue).Count -and (Test-Path (Join-Path $lb 'claude.exe'))) { $env:PATH = "$lb;$env:PATH"; Krok "claude spoza PATH: $lb" }
 if (-not @(Get-Command claude.exe, claude.cmd -CommandType Application -ErrorAction SilentlyContinue).Count) { Stop-Tu 'brak claude w PATH - instalacja i logowanie: reka twórcy' }
 Krok 'narzedzia: git, ssh-keygen, claude - sa'
 

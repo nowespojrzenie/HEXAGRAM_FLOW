@@ -203,6 +203,7 @@ function Stan-Repo($st, [string]$wynik) {
 function Wywolaj-Model($x) {
   if ($script:ModelStub) { return (& $script:ModelStub $x) }
   $cl = @(Get-Command claude.exe, claude.cmd -CommandType Application -ErrorAction SilentlyContinue)[0]   # nie claude.ps1
+  if (-not $cl) { $cl = @(Get-Command (Join-Path $env:USERPROFILE '.local\bin\claude.exe') -CommandType Application -ErrorAction SilentlyContinue)[0] }   # PATH bywa bez .local\bin (Ramie 2, 30.11)
   if (-not $cl) { return @{ rc = 127; powod = 'brak claude w PATH' } }
   $zestaw = ($x.narzedzia -replace '\([^)]*\)', '') -replace '\s', ''   # same nazwy narzedzi, bez wzorcow w nawiasach
   # --allowedTools tylko zwalnia z pytania, niczego nie zamyka (pomiar 26.11, list 005: powloka i odczyt poza katalogiem przy karcie Read,Write).
@@ -609,6 +610,7 @@ $script:Tory = [ordered]@{
     Dom-Plik $w 'od_domu/20261129-1200_ok.md' (List-Czynow ("CZYN: BUDUJ {0} {1}`nCZYN: WLEJ {2} szkielet`nCZYN: DRUK ramie2/src/a.txt 2`n{3}" -f $w.Src, $dz, $w.Cel, (Pary-Czynow))) $true
     $r = Invoke-Bieg $w.Ctx; $t = Odp-Listu $w '20261129-1200_ok'
     $tr = ((& git -C $w.Cel rev-parse 'refs/heads/szkielet^{tree}' 2>$null) | Out-String).Trim(); $ile = ((& git -C $w.Cel rev-list --count refs/heads/szkielet 2>$null) | Out-String).Trim()
+    Write-Host ('    T19 odp: {0} · tr={1} dz={2} ile={3}' -f ($t -replace "`n", ' | '), $tr, $dz, $ile)   # powod porazki widoczny w -Test (30.11: 21/23 na trzech maszynach)
     $r -eq 'CZYNY' -and $tr -eq $dz -and $ile -eq '1' -and $script:Druki.Count -eq 2 -and ([regex]::Matches($t, 'rc=0')).Count -eq 3 -and $t -match 'czyny=3' -and $script:Wywolania -eq 0 }
   'T20 WLEJ na rozjechana galaz odbity (cel bez zmian); BUDUJ ze zlym drzewem staje przed WLEJ' = { $w = Swiat-Czynow 't20'; $dz = Drzewo-Wzor $w
     Git-Cicho @('-C', (Join-Path $w.Dir 'wzor'), '-c', 'user.name=x', '-c', 'user.email=x@invalid', '-c', 'commit.gpgsign=false', 'commit', '-q', '-m', 'obcy')
@@ -617,6 +619,7 @@ $script:Tory = [ordered]@{
     $r1 = Invoke-Bieg $w.Ctx; $t1 = Odp-Listu $w '20261129-1300_r'
     Dom-Plik $w 'od_domu/20261129-1301_d.md' (List-Czynow ("CZYN: BUDUJ {0} {1}`nCZYN: WLEJ {2} nowa`n{3}" -f $w.Src, ('0' * 40), $w.Cel, (Pary-Czynow))) $true
     $r2 = Invoke-Bieg $w.Ctx; $t2 = Odp-Listu $w '20261129-1301_d'
+    Write-Host ('    T20 odp1: {0}' -f ($t1 -replace "`n", ' | ')); Write-Host ('    T20 odp2: {0}' -f ($t2 -replace "`n", ' | '))
     $r1 -eq 'CZYNY' -and $t1 -match 'WLEJ rc=[1-9]' -and $t1 -match 'czyny=1' -and $script:Druki.Count -eq 0 -and ((Refy-Celu $w) -join ';') -eq ($przed -join ';') -and $t2 -match 'BUDUJ rc=1 · drzewo' -and $t2 -notmatch 'WLEJ' }
   'T21 ODPOWIEDZ: pelna -> tresc pod OBCE; e-mail i 9+ cyfr zamaskowane' = { $w = Start-Toru 't21'
     Dom-Plik $w 'od_domu/KARTA.md' "# KARTA`nMODEL: haiku`nLIMIT: 6/h`nODPOWIEDZ: pelna`n" $true
