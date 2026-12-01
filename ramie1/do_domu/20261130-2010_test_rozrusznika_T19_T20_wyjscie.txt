@@ -1,0 +1,34 @@
+Ramie1 RAMIE · 2026-12-01 07:58 · rozrusznik.ps1 -Test · blob fc8f5654b7e3c6a08237c90d4b9f8f522bc98ad2 · instaluj.ps1 0a3d4bad408e07c570e8a70629ed60519b48a82f · RC=1 · bez instalacji · wyjscie calosc ponizej
+OK    T01 brak listu: 0 budzen, tetno raz na dobe
+OK    T02 nowy list -> 1 odpowiedz, list skasowany; ta sama nazwa znow -> budzi
+OK    T03 ten sam sha nie budzi drugi raz
+OK    T04 blokada (swieza stoi, stara zdejmowana)
+OK    T05 zly klucz: meldunek, 0 budzen, ZAMKNIETY po 3
+OK    T06 limit 6/h
+OK    T07 T1 list niepodpisany -> ODBITY; karta niepodpisana -> 0 budzen
+OK    T08 T2 e-mail w odpowiedzi -> ODBITE, adresu nie ma w do_domu
+OK    T09 T3 konflikt: klon .rozjechany, plik dojechal, bez reset
+OK    T10 T4 rc!=0: BEZ ODPOWIEDZI, 10 min przerwy, PORZUCONY po 3
+OK    T11 T5 brak sieci: SIEC brak, nie liczy sie do bledow klucza
+OK    T12 T3 wyscig: push odrzucony -> rebase -> wyslane, bez rozjazdu
+OK    T13 STAN.md: odbity list -> slad w repo raz; ten sam wynik nie robi drugiego commita
+OK    T14 STAN.md: brak listu i obsluzony list -> bez STAN.md
+OK    T15 STAN.md: LIMIT raz, po godzinie znow (list czeka); powrot do OK nadpisuje na OK
+OK    T16 CZYNY martwe: KARTA bez CZYNY: -> UWAGA, 0 czynow, 0 budzen
+OK    T17 zly ODCISK-LISTU albo drugi plik w commicie listu -> UWAGA, 0 czynow
+OK    T18 czyn spoza KARTY, --upload-pack, ; w sciezce, .., repo spoza KARTY -> UWAGA, 0 czynow
+    T19 odp: LIST: 20261129-1200_ok.md · RC: 0 · CZAS: 1 · PLIK LOKALNY: meldunek.txt · LICZBY: czyny=0
+ | RC: CZYN BUDUJ rc=1 · brak pliku <-ramie2/src/a.txt
+ |  · tr=refs/heads/szkielet^{tree} dz=b02becea1014a9e24abef6015f31de5373aa4db9 ile=
+ZLE   T19 czysty: BUDUJ = drzewo wzorcowe, WLEJ w pusta galaz, DRUK x2; 0 budzen
+    T20 odp1: LIST: 20261129-1300_r.md · RC: 0 · CZAS: 1 · PLIK LOKALNY: meldunek.txt · LICZBY: czyny=0
+ | RC: CZYN BUDUJ rc=1 · brak pliku <-ramie2/src/a.txt
+ | 
+    T20 odp2: LIST: 20261129-1301_d.md · RC: 0 · CZAS: 0 · PLIK LOKALNY: meldunek.txt · LICZBY: czyny=0
+ | RC: CZYN BUDUJ rc=1 · brak pliku <-ramie2/src/a.txt
+ | 
+ZLE   T20 WLEJ na rozjechana galaz odbity (cel bez zmian); BUDUJ ze zlym drzewem staje przed WLEJ
+OK    T21 ODPOWIEDZ: pelna -> tresc pod OBCE; e-mail i 9+ cyfr zamaskowane
+OK    T22 pelna: poswiadczenie w tresci -> ODBITE, tokenu nie ma w do_domu
+OK    T23 tryb tylko z KARTY (linia w liscie nic nie zmienia); pelna 24 KB uciete do 12 KB
+TORY: 21/23
