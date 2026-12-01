@@ -275,8 +275,9 @@ function Plan-Czynow([string]$tresc, $k) {
       if ($n -eq 'WLEJ' -and $k.repo -notcontains ($a -split ' ')[0]) { return @{ uwaga = 'WLEJ: repo spoza linii REPO: w KARCIE' } }
       $plan += @{ n = $n; a = $a }
     } elseif ($l -match '^PARA:\s*(.*?)\s*$') {
-      if ($Matches[1] -notmatch '^\w[\w./-]{0,199}(<-\w[\w./-]{0,199})?$' -or $Matches[1] -match '\.\.') { return @{ uwaga = 'zla PARA' } }
-      $pary += $Matches[1]
+      $v = $Matches[1]   # najpierw do zmiennej: udane -notmatch nadpisuje $Matches (bylo: para = '<-wzor', T19/T20 ZLE 30.11-01.12)
+      if ($v -notmatch '^\w[\w./-]{0,199}(<-\w[\w./-]{0,199})?$' -or $v -match '\.\.') { return @{ uwaga = 'zla PARA' } }
+      $pary += $v
     } elseif ($l -match '^WIADOMOSC:\s*(.*?)\s*$') { $wiad = $Matches[1] }
   }
   if (-not $plan.Count -or $plan.Count -gt 8) { return @{ uwaga = 'czynow 0 albo ponad 8' } }
