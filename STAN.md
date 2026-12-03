@@ -60,3 +60,21 @@
 - Polecenie matki: położyć kanon/plany/zrodla/LIST_ramie1_2026-12-03_furgonetka_i_inpost.md (KRONOS 7fbffae) do ramie1/od_domu/. NIE wykonane, pliku z KRONOS nie czytano.
 - Powód: to list zwiadu sieciowego (ta sama klasa co wstrzymana część B). Zatwierdzone przez twórcę w tym oknie są tylko: skrypty, KARTY i listy instalacyjne z KRONOS do FLOW. Zgoda na listy zwiadu to relacja matki, nie wpis twórcy w oknie; pytanie o część B i zdanie dla Ramienia 2 czekają na jego odpowiedź.
 - Po słowie twórcy w oknie: sprawdzić list pod kątem imion/danych prywatnych/kluczy, położyć jako 20261203-HHMM_furgonetka_i_inpost.md, zwrotka z sha.
+
+## ZWROTKA 03.12 (inwentarz LIST_ramie1_* — tylko nazwy z KRONOS origin/prywatna 3fca16f2, treści nie czytano)
+Stan FLOW na cd6eae8. ramie1/od_domu zawiera tylko KARTA.md i 20261130-1904_odp_gotowosc_ramie1.md (reszta odebrana i skasowana przez Ramię 1 20261203 19:34–19:43).
+| list (KRONOS) | stan we FLOW |
+|---|---|
+| 2026-12-01_L1_czaszkowo_krzyzowa | nie leży, nie ma odpowiedzi — WSTRZYMANY (zwiad; brak słowa twórcy w oknie) |
+| 2026-12-01_L2_miod_sacharoza | j.w. WSTRZYMANY |
+| 2026-12-01_L3_prawo | j.w. WSTRZYMANY |
+| 2026-12-01_filmy_zl107 | j.w. WSTRZYMANY (do ustalenia, czy to wersja dla już odebranych film_KqX…/film_uKuH…) |
+| 2026-12-01_konkurencja_GEO | j.w. WSTRZYMANY |
+| 2026-12-01_lista_filmow | j.w. WSTRZYMANY |
+| 2026-12-01_reklamy_w_AI | j.w. WSTRZYMANY |
+| 2026-12-02_agent_kupuje_w_sklepie | j.w. WSTRZYMANY |
+| 2026-12-02_modele_chinskie_i_dostrajanie | j.w. WSTRZYMANY |
+| 2026-12-03_furgonetka_i_inpost | j.w. WSTRZYMANY |
+| 2026-12-03_aktualizacja_rozrusznika | położony 03.12 13:09 (51b8599) jako 20261203-1410_…; MA ODPOWIEDZI: 1955 (ZAINSTALOWANY, TORY 44/44, 19:34) i 2035 (list jako list.md: „nie wykonany w całości” — KARTA bez powłoki/gita) |
+Uwaga praktyczna (z odpowiedzi Ramienia 1, dane): listy zwiadu z 01.12 wróciły „nie wykonany” — w sesji z listu dostępne tylko Read/Write, bez WebSearch/WebFetch, mimo że KARTA je dopuszcza (do_domu 1941, 1943). Położenie kolejnych zwiadów nie da wyniku, dopóki to nie zostanie rozstrzygnięte; do decyzji twórcy/matki.
+Wstrzymanie: zgoda na listy zwiadu to relacja matki, nie słowo twórcy w tym oknie. Po słowie twórcy: kontrola imion/danych/kluczy, położenie, zwrotka z sha.
