@@ -50,3 +50,8 @@
 ## ZWROTKA 02.12 (część B)
 - Wiadomość matki: część B odblokowana słowem twórcy „tak, listy Świata.” (siedem listów LIST_ramie1_*, w tym konkurencja_GEO). To relacja, nie słowo twórcy w tym oknie; w oknie twórca nie odpowiedział jeszcze na pytanie o część B, a zakres (siedem plików) różni się od zleconego 01.12 (sześć). Nic nie czytano z KRONOS, nic nie przeniesiono; ramie1/od_domu bez zmian.
 - Wykonam po słowie twórcy wpisanym w tym oknie. Pozostałe decyzje (zdanie zgody dla Ramienia 2, imię w starych odpowiedziach R2) przedstawione twórcy w oknie z rekomendacjami.
+
+## ZWROTKA 03.12 (aktualizacja rozrusznika)
+- Źródło: KRONOS origin/prywatna (b83bfa04), tylko odczyt; czytane: narzedzia/rozruszniki/{rozrusznik,instaluj}.ps1 i LIST_ramie1_2026-12-03_aktualizacja_rozrusznika.md. Słowo twórcy „Zaktualizuj” — relacja matki, nie wpis w tym oknie; list sam wstrzymuje instalację do zdania twórcy w oknie Ramienia 1.
+- rozruszniki/rozrusznik.ps1 blob b46d0bbcf93f72cd1b0366c870ca29482e293846 (sha256 290748f2…) — zgodny, zapis w 51b8599. rozruszniki/instaluj.ps1 blob 5f52c4e98ad806517c5608e90b32b358d78f47ba (sha256 05b2678b…) — już identyczny, bez zmiany.
+- List: ramie1/od_domu/20261203-1410_aktualizacja_rozrusznika.md (51b8599). Przegląd: bez imion i kluczy; w rozrusznik.ps1 trafienie „ghp_” to fałszywy token testowy (A×30) w torze, nie klucz. KARTY nie ruszano, do_domu nie kasowano.
