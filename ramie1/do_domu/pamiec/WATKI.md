@@ -5,3 +5,4 @@
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
 - 2026-12-03 19:34 · 20261129-1700_instalacja_rozrusznika.md · ODPOWIEDZ · skrypt f74401b2
+- 2026-12-03 19:35 · 20261130-2004_test_rozrusznika_T19_T20.md · ODPOWIEDZ · skrypt f74401b2
