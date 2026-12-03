@@ -55,3 +55,8 @@
 - Źródło: KRONOS origin/prywatna (b83bfa04), tylko odczyt; czytane: narzedzia/rozruszniki/{rozrusznik,instaluj}.ps1 i LIST_ramie1_2026-12-03_aktualizacja_rozrusznika.md. Słowo twórcy „Zaktualizuj” — relacja matki, nie wpis w tym oknie; list sam wstrzymuje instalację do zdania twórcy w oknie Ramienia 1.
 - rozruszniki/rozrusznik.ps1 blob b46d0bbcf93f72cd1b0366c870ca29482e293846 (sha256 290748f2…) — zgodny, zapis w 51b8599. rozruszniki/instaluj.ps1 blob 5f52c4e98ad806517c5608e90b32b358d78f47ba (sha256 05b2678b…) — już identyczny, bez zmiany.
 - List: ramie1/od_domu/20261203-1410_aktualizacja_rozrusznika.md (51b8599). Przegląd: bez imion i kluczy; w rozrusznik.ps1 trafienie „ghp_” to fałszywy token testowy (A×30) w torze, nie klucz. KARTY nie ruszano, do_domu nie kasowano.
+
+## ZWROTKA 03.12 (list furgonetka_i_inpost)
+- Polecenie matki: położyć kanon/plany/zrodla/LIST_ramie1_2026-12-03_furgonetka_i_inpost.md (KRONOS 7fbffae) do ramie1/od_domu/. NIE wykonane, pliku z KRONOS nie czytano.
+- Powód: to list zwiadu sieciowego (ta sama klasa co wstrzymana część B). Zatwierdzone przez twórcę w tym oknie są tylko: skrypty, KARTY i listy instalacyjne z KRONOS do FLOW. Zgoda na listy zwiadu to relacja matki, nie wpis twórcy w oknie; pytanie o część B i zdanie dla Ramienia 2 czekają na jego odpowiedź.
+- Po słowie twórcy w oknie: sprawdzić list pod kątem imion/danych prywatnych/kluczy, położyć jako 20261203-HHMM_furgonetka_i_inpost.md, zwrotka z sha.
