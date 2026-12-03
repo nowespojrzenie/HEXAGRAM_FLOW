@@ -13,3 +13,5 @@
 - 2026-12-03 19:35 · 20261130-2004_test_rozrusznika_T19_T20.md · Lista z krokami wymagajacymi narzedzi spoza NARZEDZIA w KARTA nie zostanie wykonana; odpowiedz ma wtedy wskazac brakujace kroki.
 - 2026-12-03 19:37 · 20261201-1106_film_KqX-7CfxoaM.md · Gdy WebFetch/WebSearch sa wylaczone w sesji, lista z zadaniem sieciowym ma byc zglaszana od razu jako STATUS: nie wykonany, z lista brakujacych
 - 2026-12-03 19:37 · 20261201-1106_film_KqX-7CfxoaM.md · Zanim zaczniesz, sprawdz w KARTA miejsce zwrotu (do_domu vs odpowiedz.md) i zglos rozbieznosc w odpowiedzi.
+- 2026-12-03 19:39 · 20261201-1208_film_uKuH1R20r2w.md · Przed startem sprawdz w sesji, czy WebFetch/WebSearch sa dostepne; gdy nie, od razu zglos STATUS: nie wykonany z lista brakujacych krokow.
+- 2026-12-03 19:39 · 20261201-1208_film_uKuH1R20r2w.md · Sprawdz miejsce zwrotu w KARTA (do_domu vs odpowiedz.md) i zglos rozbieznosc w odpowiedzi, zanim zaczniesz.
