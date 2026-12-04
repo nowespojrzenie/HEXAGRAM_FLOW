@@ -27,3 +27,4 @@
 - 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · Gdy miejsce zwrotu w liscie rozni sie od KARTA.md albo lista wymaga commita w katalogu bez git, zglos to w odpowiedz.md przed reszta listu.
 - 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · Przed startem sprawdz w sesji, czy WebSearch/WebFetch sa dostepne; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krokow i nie 
 - 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · Rozbieznosc miejsca zwrotu (list vs KARTA vs polecenie) i podpis commita w katalogu bez git zglaszaj w odpowiedz.md przed reszta listu.
+- 2026-12-04 13:09 · 20261204-1204_modele_chinskie_i_dostrajanie.md · Przed startem sprawdz, czy WebSearch i WebFetch sa w zestawie narzedzi sesji; gdy ich brak, zapisz STATUS: nie wykonany z lista br
