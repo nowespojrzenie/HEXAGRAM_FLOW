@@ -25,3 +25,5 @@
 - 2026-12-04 13:03 · 20261204-1201_ciaglosc_agenta.md · Przy rozbieznosci miejsca zwrotu lub podpisu commita w katalogu bez git zglos ja w odpowiedz.md przed wykonaniem reszty listu.
 - 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · Przed startem sprawdz w liscie narzedzi sesji WebSearch i WebFetch; gdy ich brak, od razu zapisz STATUS: nie wykonany z lista brakujacych kr
 - 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · Gdy miejsce zwrotu w liscie rozni sie od KARTA.md albo lista wymaga commita w katalogu bez git, zglos to w odpowiedz.md przed reszta listu.
+- 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · Przed startem sprawdz w sesji, czy WebSearch/WebFetch sa dostepne; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krokow i nie 
+- 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · Rozbieznosc miejsca zwrotu (list vs KARTA vs polecenie) i podpis commita w katalogu bez git zglaszaj w odpowiedz.md przed reszta listu.
