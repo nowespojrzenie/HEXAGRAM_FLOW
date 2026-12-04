@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-03 19:35 · 20261130-2004_test_rozrusznika_T19_T20.md · Przed wykonaniem listu sprawdz KARTA.md - jesli lista wymaga git/powloki, a KARTA tego zabrania, zglos to w odpowiedz.md zamiast wykony
 - 2026-12-03 19:35 · 20261130-2004_test_rozrusznika_T19_T20.md · Lista z krokami wymagajacymi narzedzi spoza NARZEDZIA w KARTA nie zostanie wykonana; odpowiedz ma wtedy wskazac brakujace kroki.
 - 2026-12-03 19:37 · 20261201-1106_film_KqX-7CfxoaM.md · Gdy WebFetch/WebSearch sa wylaczone w sesji, lista z zadaniem sieciowym ma byc zglaszana od razu jako STATUS: nie wykonany, z lista brakujacych
 - 2026-12-03 19:37 · 20261201-1106_film_KqX-7CfxoaM.md · Zanim zaczniesz, sprawdz w KARTA miejsce zwrotu (do_domu vs odpowiedz.md) i zglos rozbieznosc w odpowiedzi.
@@ -38,3 +37,5 @@
 - 2026-12-04 14:05 · 20261204-1208_reklamy_w_AI.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) i wymog commita w katalogu bez git zglaszaj na poczatku odpowiedz.md, zanim zrobisz reszte list
 - 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · Przed startem sprawdzic zestaw narzedzi sesji (WebSearch, WebFetch); gdy ich brak, od razu zapisac STATUS: nie wykonany z lista brakujacyc
 - 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) i wymog commita w katalogu bez git zglaszac na poczatku odpowiedz.md, zanim zrobi sie 
+- 2026-12-04 14:11 · 20261204-1210_L2_miod_sacharoza.md · Przed startem sprawdzic, czy WebSearch i WebFetch sa w zestawie narzedzi sesji; gdy ich brak, od razu zapisac STATUS: nie wykonany z lista bra
+- 2026-12-04 14:11 · 20261204-1210_L2_miod_sacharoza.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) oraz brak repo git dla podpisu commita zglaszac na poczatku odpowiedz.md.

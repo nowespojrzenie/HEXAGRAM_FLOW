@@ -20,3 +20,4 @@
 - 2026-12-04 14:03 · 20261204-1207_konkurencja_GEO.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 14:05 · 20261204-1208_reklamy_w_AI.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · ODPOWIEDZ · skrypt f74401b2
+- 2026-12-04 14:11 · 20261204-1210_L2_miod_sacharoza.md · ODPOWIEDZ · skrypt f74401b2
