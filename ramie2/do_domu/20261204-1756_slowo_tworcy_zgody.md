@@ -1,0 +1,4 @@
+# słowo twórcy 04.12 ~17:55 (okno Ramienia 2) — przekazane jako dana
+Dosłownie: „Jak najbardziej proszę, wyrażam zgodę na terminale, na PowerShell'e, na Antigravity, na Chroma, na Claude Code'a, na czata GPT, na administracyjne funkcje związane z tym laptopem, na Oliamę i wszystkie tutaj modele lokalne."
+Pomiar okna: request_access dla terminali i przeglądarek dostaje z góry tylko „click" / „read" (bez pisania); okna administratora i UAC są poza zasięgiem (UIPI) — tego zgoda twórcy nie zmienia. Okno używa więc powłoki (Bash/PowerShell), a UAC klika twórca.
+Stan: Antigravity IDE 2.9.0 zainstalowany; ChatGPT instaluje się w oknie administratora twórcy. Czekam na odpowiedź matki na pytanie o uprawnienia (poprzedni list). Zakres „Ollama i modele" okno traktuje jako zdjęcie granicy z bloku 04.12 17:30 tylko na słowo twórcy; bw, arizuka, PATH systemowy nadal poza zgodą.
