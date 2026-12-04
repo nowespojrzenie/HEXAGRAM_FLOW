@@ -16,3 +16,4 @@
 - 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 13:09 · 20261204-1204_modele_chinskie_i_dostrajanie.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 13:11 · 20261204-1205_filmy_zl107.md · ODPOWIEDZ · skrypt f74401b2
+- 2026-12-04 13:13 · 20261204-1206_lista_filmow.md · ODPOWIEDZ · skrypt f74401b2
