@@ -23,3 +23,5 @@
 - 2026-12-03 20:35 · 20261203-1410_aktualizacja_rozrusznika.md · Krok ktory wlacza zadanie ruszaj tylko po zdaniu tworcy w biezacym oknie; zapisz tez rozbieznosc miejsca zwrotu z KARTA.
 - 2026-12-04 13:03 · 20261204-1201_ciaglosc_agenta.md · Przed startem sprawdz w liscie narzedzi sesji, czy WebSearch/WebFetch sa dostepne; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krok
 - 2026-12-04 13:03 · 20261204-1201_ciaglosc_agenta.md · Przy rozbieznosci miejsca zwrotu lub podpisu commita w katalogu bez git zglos ja w odpowiedz.md przed wykonaniem reszty listu.
+- 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · Przed startem sprawdz w liscie narzedzi sesji WebSearch i WebFetch; gdy ich brak, od razu zapisz STATUS: nie wykonany z lista brakujacych kr
+- 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · Gdy miejsce zwrotu w liscie rozni sie od KARTA.md albo lista wymaga commita w katalogu bez git, zglos to w odpowiedz.md przed reszta listu.
