@@ -22,3 +22,4 @@
 - 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 14:11 · 20261204-1210_L2_miod_sacharoza.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 14:13 · 20261204-1211_L3_prawo.md · ODPOWIEDZ · skrypt f74401b2
+- 2026-12-04 23:09 · 20261204-2153_WZOR_karty_do_domu.md · ODPOWIEDZ · skrypt f74401b2
