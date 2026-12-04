@@ -21,3 +21,5 @@
 - 2026-12-03 19:43 · 20261201-1316_zwiad_strony_dla_agentow.md · gdy KARTA.md i polecenie podaja inne miejsce zwrotu albo lista wymaga podpisu commita w katalogu bez git, zglos rozbieznosc w odpowiedz
 - 2026-12-03 20:35 · 20261203-1410_aktualizacja_rozrusznika.md · Gdy KARTA zabrania powloki lub gita, a list wymaga ich w krokach 1-2, nie wykonuj tych krokow; zglos brakujace kroki w odpowiedz.md.
 - 2026-12-03 20:35 · 20261203-1410_aktualizacja_rozrusznika.md · Krok ktory wlacza zadanie ruszaj tylko po zdaniu tworcy w biezacym oknie; zapisz tez rozbieznosc miejsca zwrotu z KARTA.
+- 2026-12-04 13:03 · 20261204-1201_ciaglosc_agenta.md · Przed startem sprawdz w liscie narzedzi sesji, czy WebSearch/WebFetch sa dostepne; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krok
+- 2026-12-04 13:03 · 20261204-1201_ciaglosc_agenta.md · Przy rozbieznosci miejsca zwrotu lub podpisu commita w katalogu bez git zglos ja w odpowiedz.md przed wykonaniem reszty listu.
