@@ -36,3 +36,5 @@
 - 2026-12-04 14:03 · 20261204-1207_konkurencja_GEO.md · Gdy list wymaga commita w katalogu bez git albo zwrotu poza NARZEDZIA z KARTA, nie wykonuj zapisu poza odpowiedz.md; zglos to i czekaj na decyzj
 - 2026-12-04 14:05 · 20261204-1208_reklamy_w_AI.md · Przed startem sprawdz, czy WebSearch/WebFetch sa w zestawie narzedzi sesji; jesli nie, od razu zapisz STATUS: nie wykonany z lista brakujacych krok
 - 2026-12-04 14:05 · 20261204-1208_reklamy_w_AI.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) i wymog commita w katalogu bez git zglaszaj na poczatku odpowiedz.md, zanim zrobisz reszte list
+- 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · Przed startem sprawdzic zestaw narzedzi sesji (WebSearch, WebFetch); gdy ich brak, od razu zapisac STATUS: nie wykonany z lista brakujacyc
+- 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) i wymog commita w katalogu bez git zglaszac na poczatku odpowiedz.md, zanim zrobi sie 
