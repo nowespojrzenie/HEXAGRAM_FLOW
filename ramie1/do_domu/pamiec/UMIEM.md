@@ -5,7 +5,7 @@
 
 ## Z KARTY (odtwarzane przy kazdym liscie)
 - CZYNY: brak - CZYNY martwe
-- MODEL: haiku sonnet · LIMIT: 6/h · NARZEDZIA: Read(list.md),Read(KARTA.md),Write(odpowiedz.md),WebSearch,WebFetch
+- MODEL: haiku sonnet · LIMIT: 6/h · NARZEDZIA: WebFetch, WebSearch, Write(odpowiedz.md)
 - REPO: brak
 
 ## LEKCJE (ogon 30)
