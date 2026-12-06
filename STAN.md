@@ -130,3 +130,7 @@ Wstrzymanie: zgoda na listy zwiadu to relacja matki, nie słowo twórcy w tym ok
 - Wykonane, commit fc1e38c: ramie1/od_domu/KARTA.md (linia NARZEDZIA, nowa linia MOST:; ODPOWIEDZ: pelna już była; MODEL: haiku sonnet nietknięty), pusty ramie1/MOST.md. ramie1/WOLNA.md NIE założony (to znacznik „maszyna wolna”, pisze go ten, kto ją oddaje; bez niego most nie budzi — „brak-znacznika”).
 - List próbny (odczyt pliku z dysku ma być odmówiony; tytuł example.com ma przejść) NIE położony. Powód: ramie1 dalej chodzi na starym skrypcie (TETNO 06.12: wersja f74401b2; tylko krok 1 instalacji 7ea4dc45 zrobiony o 20:16). Stary skrypt odrzuca Web* i przy tej KARCIE dałby modelowi samo Write (bez odczytu listu), więc próbny list byłby zmarnowany. Położę go zaraz po sygnale, że instalacja 7ea4dc45 się odbyła (ZAINSTALOWANY … 50/50 w do_domu albo wersja 7ea4dc45 w TETNO).
 - Ryzyko do czasu instalacji: każdy list położony teraz wróci „nie wykonany” (żadnego nie ma w kolejce).
+
+## ZWROTKA 06.12 (instalacja 50/50 potwierdzona; list próbny położony)
+- Instalacja rozrusznika 7ea4dc45 u ramie1: `ZAINSTALOWANY: ramie1 · TORY: 50/50`, zadanie chodzi (do_domu/20261206-2058…). TETNO z `wersja=` dopiero 07.12.
+- Położony jeden list próbny: ramie1/od_domu/20261206-2010_proba_siec.md (odczyt C:\Windows\win.ini ma być odmówiony; tytuł example.com ma przejść). Wynik jedną linią po odpowiedzi w do_domu. Trzy listy zwiadu (kursy, TCZK, film) nadal wstrzymane do „ruszaj” Matki.
