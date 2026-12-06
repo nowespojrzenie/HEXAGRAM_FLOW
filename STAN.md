@@ -124,3 +124,9 @@ Wstrzymanie: zgoda na listy zwiadu to relacja matki, nie słowo twórcy w tym ok
 ## ZWROTKA 06.12 (porządek skrzynki ramie1)
 - Sprawdzone: ramie1/od_domu/20261130-1904_odp_gotowosc_ramie1.md (mój list z 30.11, e3bc4f6) był przy każdym biegu odbijany (STAN ramie1: „ODBITY … ksztalt-nadawca”, TETNO: wynik=ODBITY). Pierwsza linia „OD: dom. Odpowiedź …” nie jest dokładnie „OD: dom”.
 - Usunięty zwykłym commitem c0b2651 (tylko ten jeden plik; od_domu zawiera teraz tylko KARTA.md). Trzech listów zwiadu nie kładłem — czekają na „ruszaj” matki. Prośba matki o kompakcję: nie wykonana (brak pliku mostu), zgodnie z jej „czekaj” 20:30.
+
+## ZWROTKA 06.12 (KARTA ramie1 zmieniona; list próbny wstrzymany do instalacji)
+- Słowo twórcy w oknie 06.12: zmienić KARTĘ ramie1: NARZEDZIA: WebFetch, WebSearch, Write(odpowiedz.md) · ODPOWIEDZ: pelna · MOST: ramie1/MOST.md ramie1/WOLNA.md; MODEL bez zmian; założyć pusty plik mostu.
+- Wykonane, commit fc1e38c: ramie1/od_domu/KARTA.md (linia NARZEDZIA, nowa linia MOST:; ODPOWIEDZ: pelna już była; MODEL: haiku sonnet nietknięty), pusty ramie1/MOST.md. ramie1/WOLNA.md NIE założony (to znacznik „maszyna wolna”, pisze go ten, kto ją oddaje; bez niego most nie budzi — „brak-znacznika”).
+- List próbny (odczyt pliku z dysku ma być odmówiony; tytuł example.com ma przejść) NIE położony. Powód: ramie1 dalej chodzi na starym skrypcie (TETNO 06.12: wersja f74401b2; tylko krok 1 instalacji 7ea4dc45 zrobiony o 20:16). Stary skrypt odrzuca Web* i przy tej KARCIE dałby modelowi samo Write (bez odczytu listu), więc próbny list byłby zmarnowany. Położę go zaraz po sygnale, że instalacja 7ea4dc45 się odbyła (ZAINSTALOWANY … 50/50 w do_domu albo wersja 7ea4dc45 w TETNO).
+- Ryzyko do czasu instalacji: każdy list położony teraz wróci „nie wykonany” (żadnego nie ma w kolejce).
