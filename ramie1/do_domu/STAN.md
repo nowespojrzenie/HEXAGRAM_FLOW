@@ -1,4 +1,4 @@
-STAN: BLAD-MODELU · 2026-12-06 22:18 · ramie1 · eb04421b · claude -p nie dal odpowiedzi - ponowna proba po 10 min
+STAN: CZEKA · 2026-12-06 22:20 · ramie1 · eb04421b · przerwa 10 min po nieudanej probie - list czeka
 MELD: 2026-12-04 11:53 · ramie1 · SIEĆ: brak
 MELD: 2026-12-04 11:55 · ramie1 · SIEĆ: jest
 MELD: 2026-12-04 13:15 · ramie1 · LIMIT 6/h osiagniety; list 20261204-1207_konkurencja_GEO.md czeka
