@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-03 20:35 · 20261203-1410_aktualizacja_rozrusznika.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 13:03 · 20261204-1201_ciaglosc_agenta.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · ODPOWIEDZ · skrypt f74401b2
 - 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · ODPOWIEDZ · skrypt f74401b2
@@ -24,3 +23,4 @@
 - 2026-12-06 22:18 · 20261206-2102_film_M7DZS0WnrGA.md · BLAD-MODELU proba 1/3 · skrypt eb04421b
 - 2026-12-06 22:28 · 20261206-2102_film_M7DZS0WnrGA.md · ODPOWIEDZ · skrypt eb04421b
 - 2026-12-06 22:31 · 20261206-2103_ceny_kursow_zl99.md · BLAD-MODELU proba 1/3 · skrypt eb04421b
+- 2026-12-06 22:57 · 20261206-2103_ceny_kursow_zl99.md · BLAD-MODELU proba 2/3 · skrypt eb04421b
