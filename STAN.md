@@ -120,3 +120,7 @@ Wstrzymanie: zgoda na listy zwiadu to relacja matki, nie słowo twórcy w tym ok
 - Przegląd zmian względem b46d0bbc (diff 205 linii): sieć tylko dla maszyny ramie1 przy Web* w podpisanej KARCIE, w trybie sieci bez odczytu plików; Bash/PowerShell/MCP dalej nigdy; do tego martwa bez linii MOST: funkcja MOST (zl91 §24.7). Nie wykryto imion, kluczy ani ścieżek maszyn.
 - Instrukcja instalacji: ramie1/INSTALACJA_rozrusznika_7ea4dc45.md (poza od_domu), z zastrzeżeniem, że instalacja rusza dopiero po zdaniu twórcy w oknie Ramienia 1. Trzech listów zwiadu NIE kładłem (czekają na następne „ruszaj” matki po instalacji i zmianie KARTY). KARTY nie ruszałem.
 - Ostatni znak życia Ramienia 1 z FLOW: commit ef40fa5, 06.12 13:51 (TETNO/STAN); wersja skryptu w TETNO: f74401b2 (instalacja 03.12, 44 tory); ostatni TETNO: biegi=100 listy=0 wynik=ODBITY (ODBITY dotyczy starego 20261130-1904_odp_gotowosc_ramie1.md w od_domu).
+
+## ZWROTKA 06.12 (porządek skrzynki ramie1)
+- Sprawdzone: ramie1/od_domu/20261130-1904_odp_gotowosc_ramie1.md (mój list z 30.11, e3bc4f6) był przy każdym biegu odbijany (STAN ramie1: „ODBITY … ksztalt-nadawca”, TETNO: wynik=ODBITY). Pierwsza linia „OD: dom. Odpowiedź …” nie jest dokładnie „OD: dom”.
+- Usunięty zwykłym commitem c0b2651 (tylko ten jeden plik; od_domu zawiera teraz tylko KARTA.md). Trzech listów zwiadu nie kładłem — czekają na „ruszaj” matki. Prośba matki o kompakcję: nie wykonana (brak pliku mostu), zgodnie z jej „czekaj” 20:30.
