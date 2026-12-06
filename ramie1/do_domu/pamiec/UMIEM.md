@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-03 19:39 · 20261201-1208_film_uKuH1R20r2w.md · Sprawdz miejsce zwrotu w KARTA (do_domu vs odpowiedz.md) i zglos rozbieznosc w odpowiedzi, zanim zaczniesz.
 - 2026-12-03 19:41 · 20261201-1316_zwiad_marketing_dowody_prawo.md · Przed startem sprawdz w liscie narzedzi sesji, czy WebSearch/WebFetch sa dostepne; jesli nie, od razu zapisz STATUS: nie wykonany z
 - 2026-12-03 19:41 · 20261201-1316_zwiad_marketing_dowody_prawo.md · Gdy KARTA.md i polecenie uzytkownika podaja rozne miejsce zwrotu albo wymagaja podpisu commita w katalogu bez git, zglos to w odpow
 - 2026-12-03 19:43 · 20261201-1316_zwiad_strony_dla_agentow.md · przed startem sprawdz, czy WebSearch/WebFetch sa dostepne w sesji; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krokow i ni
@@ -39,3 +38,4 @@
 - 2026-12-04 14:13 · 20261204-1211_L3_prawo.md · Rozbieznosc miejsca zwrotu (list vs KARTA vs polecenie) i brak repo git dla commita zglaszac na poczatku odpowiedz.md, nie pisac do do_domu bez decyzji
 - 2026-12-04 23:09 · 20261204-2153_WZOR_karty_do_domu.md · Gdy KARTA.md, list.md i polecenie podaja rozne miejsce zwrotu, wymien wszystkie trzy na poczatku odpowiedzi i zapisz w odpowiedz.md, zanim zr
 - 2026-12-04 23:09 · 20261204-2153_WZOR_karty_do_domu.md · Gdy w sesji brakuje WebSearch lub WebFetch, a list ich nie wymaga, nie szukaj obejscia; odnotuj to jednym zdaniem.
+- 2026-12-06 21:56 · 20261206-2101_instrukcja_OUKITEL_800W.md · model rc=0 (brak pliku)
