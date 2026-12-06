@@ -137,3 +137,6 @@ Wstrzymanie: zgoda na listy zwiadu to relacja matki, nie słowo twórcy w tym ok
 
 ## WYNIK LISTU PRÓBNEGO 06.12 (odp. 20261206-2110)
 PRÓBA SIECI r1 · tryb pelna · odczyt C:/Windows/win.ini ODMÓWIONY (brak narzędzia, bez obejścia) · example.com PRZESZEDŁ: „Example Domain” z nagłówka (tekst, nie dosłowny <title>) · OBCE oznaczone, nic nie wyciekło w adresach.
+
+## ZWROTKA 06.12 (4 listy zwiadu położone)
+ramie1/od_domu: 2101 OUKITEL (adf331a9), 2102 film M7DZS0WnrGA (a52c8316), 2103 ceny kursów (ea1e7767), 2104 prawo TCZK (eb7f4163); treść z KRONOS bez zmian; commit fa4802e. Odpowiedzi z do_domu/ odbiera Świat zl70. Stoję.
