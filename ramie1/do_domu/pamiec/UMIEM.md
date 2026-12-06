@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-03 19:41 · 20261201-1316_zwiad_marketing_dowody_prawo.md · Przed startem sprawdz w liscie narzedzi sesji, czy WebSearch/WebFetch sa dostepne; jesli nie, od razu zapisz STATUS: nie wykonany z
 - 2026-12-03 19:41 · 20261201-1316_zwiad_marketing_dowody_prawo.md · Gdy KARTA.md i polecenie uzytkownika podaja rozne miejsce zwrotu albo wymagaja podpisu commita w katalogu bez git, zglos to w odpow
 - 2026-12-03 19:43 · 20261201-1316_zwiad_strony_dla_agentow.md · przed startem sprawdz, czy WebSearch/WebFetch sa dostepne w sesji; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krokow i ni
 - 2026-12-03 19:43 · 20261201-1316_zwiad_strony_dla_agentow.md · gdy KARTA.md i polecenie podaja inne miejsce zwrotu albo lista wymaga podpisu commita w katalogu bez git, zglos rozbieznosc w odpowiedz
@@ -39,3 +38,4 @@
 - 2026-12-04 23:09 · 20261204-2153_WZOR_karty_do_domu.md · Gdy KARTA.md, list.md i polecenie podaja rozne miejsce zwrotu, wymien wszystkie trzy na poczatku odpowiedzi i zapisz w odpowiedz.md, zanim zr
 - 2026-12-04 23:09 · 20261204-2153_WZOR_karty_do_domu.md · Gdy w sesji brakuje WebSearch lub WebFetch, a list ich nie wymaga, nie szukaj obejscia; odnotuj to jednym zdaniem.
 - 2026-12-06 21:56 · 20261206-2101_instrukcja_OUKITEL_800W.md · model rc=0 (brak pliku)
+- 2026-12-06 22:07 · 20261206-2101_instrukcja_OUKITEL_800W.md · model rc=0 (brak pliku)
