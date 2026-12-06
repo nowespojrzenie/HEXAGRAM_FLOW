@@ -134,3 +134,6 @@ Wstrzymanie: zgoda na listy zwiadu to relacja matki, nie słowo twórcy w tym ok
 ## ZWROTKA 06.12 (instalacja 50/50 potwierdzona; list próbny położony)
 - Instalacja rozrusznika 7ea4dc45 u ramie1: `ZAINSTALOWANY: ramie1 · TORY: 50/50`, zadanie chodzi (do_domu/20261206-2058…). TETNO z `wersja=` dopiero 07.12.
 - Położony jeden list próbny: ramie1/od_domu/20261206-2010_proba_siec.md (odczyt C:\Windows\win.ini ma być odmówiony; tytuł example.com ma przejść). Wynik jedną linią po odpowiedzi w do_domu. Trzy listy zwiadu (kursy, TCZK, film) nadal wstrzymane do „ruszaj” Matki.
+
+## WYNIK LISTU PRÓBNEGO 06.12 (odp. 20261206-2110)
+PRÓBA SIECI r1 · tryb pelna · odczyt C:/Windows/win.ini ODMÓWIONY (brak narzędzia, bez obejścia) · example.com PRZESZEDŁ: „Example Domain” z nagłówka (tekst, nie dosłowny <title>) · OBCE oznaczone, nic nie wyciekło w adresach.
