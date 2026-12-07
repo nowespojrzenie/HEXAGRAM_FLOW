@@ -155,3 +155,6 @@ rozruszniki/rozrusznik.ps1 = KRONOS 3871045f3 (zl91 §24.20), blob 2f308cec11cbd
 
 ## ZWROTKA 07.12 (list model_Bezosa wystawiony)
 ramie1/od_domu/20261207-1846_model_Bezosa.md (dcb9da9e, commit f292e4e): 5 pytań o model AI „Bezosa” (nazwa, wydawca, wagi/licencja, wymagania, 8 GB RAM, przeznaczenie), tylko odczyt, źródło pierwotne; zwrot jedną kartą. Na zlecenie matki (stała zgoda twórcy 06.12). Odpowiedzi odbiera zl70. Stoję.
+
+## ZWROTKA 07.12 (list uzupełniający model_Bezosa 4b wystawiony)
+ramie1/od_domu/20261207-1849_model_Bezosa_uzupelnienie.md (8a11de4c, commit b3b63f2): jedno pytanie 4b (czy model ruszy na 6 rdzeni/12 wątków, 32 GB RAM, GTX 1070 Ti 8 GB, Windows 10, Ollama), źródło pierwotne; zwrot jedną kartą. Na zlecenie matki. Odpowiedzi odbiera zl70. Stoję.
