@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-04 13:11 · 20261204-1205_filmy_zl107.md · Przed startem sprawdz w zestawie narzedzi sesji WebSearch i WebFetch; gdy ich brak, od razu zapisz STATUS: nie wykonany z lista brakujacych krokow.
 - 2026-12-04 13:11 · 20261204-1205_filmy_zl107.md · Gdy miejsce zwrotu w liscie, KARTA i poleceniu sie roznia, wymien wszystkie trzy na poczatku odpowiedzi, zanim cokolwiek wykonasz.
 - 2026-12-04 13:13 · 20261204-1206_lista_filmow.md · gdy w zestawie narzedzi sesji brakuje WebSearch lub WebFetch, zapisz od razu STATUS: nie wykonany z lista brakujacych krokow, bez prob obejscia.
 - 2026-12-04 13:13 · 20261204-1206_lista_filmow.md · rozbieznosc miejsca zwrotu (list, KARTA, polecenie) oraz wymog commita w katalogu bez git zglaszaj na poczatku odpowiedz.md; nie pisz do do_domu be
@@ -39,3 +38,4 @@
 - 2026-12-07 07:34 · 20261207-0611_allegro_stacja_zasilania.md · model rc=0 (brak pliku)
 - 2026-12-07 14:05 · 20261207-1258_przetwornica_i_stacja_allegro_olx.md · model rc=0 (brak pliku)
 - 2026-12-07 14:14 · 20261207-1258_przetwornica_i_stacja_allegro_olx.md · model rc=0 (brak pliku)
+- 2026-12-07 14:24 · 20261207-1258_przetwornica_i_stacja_allegro_olx.md · model rc=0 (brak pliku)
