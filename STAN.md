@@ -149,3 +149,6 @@ rozruszniki/rozrusznik.ps1 = KRONOS dd0c6dac2, blob 1dada4d7fbf2aa4ea483d29356a0
 
 ## ZWROTKA 07.12 (list przetwornica_i_stacja wystawiony)
 ramie1/od_domu/20261207-1258_przetwornica_i_stacja_allegro_olx.md (c45999c8, commit d4ae429): 5 pozycji (przetwornica DC-DC, panel składany, czajnik, kuchenka, mata IR), Allegro+OLX, tylko odczyt; zwrot w 3 kartach cz1–cz3. Na zlecenie matki (stała zgoda twórcy 06.12). Odpowiedzi odbiera zl70. Stoję.
+
+## ZWROTKA 07.12 (rozrusznik.ps1 2f308cec położony, nie zainstalowany)
+rozruszniki/rozrusznik.ps1 = KRONOS 3871045f3 (zl91 §24.20), blob 2f308cec11cbd8fd17efe7852ba2390a917a45ff, sha256 a01816e3e9c34fff96cb037b0aa972547c5caf74112a19b120d92382159fb0b9 (zgodne przed i po). Zastępuje 1dada4d7. Commit FLOW 81fca09. Instalacji nie ruszałem: zatwierdza twórca w oknie Ramienia 1.
