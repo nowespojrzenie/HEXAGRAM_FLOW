@@ -27,7 +27,7 @@ $script:Wersja = if ($PSCommandPath) { (Get-FileHash $PSCommandPath -Algorithm S
 # ---------- narzedzia ----------
 function Teraz { Get-Date -Format 'yyyy-MM-dd HH:mm' }
 function Sek { [DateTimeOffset]::UtcNow.ToUnixTimeSeconds() }
-function Pisz([string]$t) { if (-not $script:Cisza) { Write-Host $t } }
+function Pisz([string]$t) { if (-not $script:Cisza) { Write-Host $t } else { $script:OstatniPisz = $t } }   # §24.20: w torach ostatnia linia czeka na ZLE
 function Czytaj([string]$p) { [IO.File]::ReadAllText($p, $script:U8) }
 function Zapisz-Plik([string]$p, [string]$t) {
   $d = Split-Path $p -Parent; if ($d -and -not (Test-Path $d)) { New-Item -ItemType Directory -Force -Path $d | Out-Null }
@@ -1215,12 +1215,17 @@ $script:Tory = [ordered]@{
     Dom-Plik $w 'od_domu/KARTA.md' "# KARTA`nMODEL: haiku`nLIMIT: 6/h`nNARZEDZIA: WebFetch, WebSearch, Write(odpowiedz.md)`nODPOWIEDZ: pelna`n" $true
     $script:OdpTest = "zrodlo: https://example.org/a`ncytat: Moc 800 W, pisze jan@example.com`ntwierdzenie: stacja ma 800 W`nliczba: 800 W`nstatus: ZE ZRODLA PIERWOTNEGO`r`n" +
       "zrodlo: https://example.org/b`ncytat: ladowanie 1 h`ntwierdzenie: ladowanie trwa godzine`nliczba: -`nstatus: Z RELACJI`nnie znaleziono: instrukcji PDF  `n"
-    Dom-Plik $w 'od_domu/20261206-2300_k.md' "OD: dom`nZadanie: instrukcja stacji`n" $true; $r = Invoke-Bieg $w.Ctx; $t = Odp-Listu $w '20261206-2300_k'
+    Dom-Plik $w 'od_domu/20261206-2300_k.md' "OD: dom`nZadanie: instrukcja stacji`n" $true; $r = Invoke-Bieg $w.Ctx
+    $t = (Odp-Listu $w '20261206-2300_k') -replace "`r", ''   # §24.20: Git for Windows (core.autocrlf=true) wydaje plik z CRLF - '$' w .NET nie lapie '\r'
+    $eol = ((& git -C $w.Dom ls-files --eol -- 'ramie2/do_domu/*_k_odp.md') | Out-String).Trim()   # bez CR liczy sie blob w indeksie, nie kopia robocza
     $log = (& git -C $w.Remote log -6 --format=%s "refs/heads/$($w.G)") -join ' | '
     Pisz "    T51: $r · 1. linia '$(@($t -split "`n")[0])' · log '$log'"
-    $r -eq 'ODPOWIEDZ' -and $t -match '^zrodlo: https://example\.org/a' -and $t -notmatch '(?m)^(LIST|OBCE|RC|UWAGA):' -and $t -notmatch "`r" -and
-    $t -match ('(?m)^status: ' + [regex]::Escape($script:ZePierw) + '$') -and $t -match '(?m)^cytat: Moc 800 W, pisze \[x\]$' -and $t -notmatch '@' -and
-    $t -match '(?m)^nie znaleziono: instrukcji PDF$' -and $log -match '_k_odp\.md - RC: 0 - CZAS: \d+ - KARTA' }
+    $war = [ordered]@{
+      'bieg ODPOWIEDZ' = $r -eq 'ODPOWIEDZ'; '1. linia zrodlo: https://example.org/a' = $t -match '^zrodlo: https://example\.org/a'
+      'bez LIST/OBCE/RC/UWAGA' = $t -notmatch '(?m)^(LIST|OBCE|RC|UWAGA):'; 'blob bez CR (i/lf)' = $eol -match '^i/lf\s'
+      'status po polsku' = $t -match ('(?m)^status: ' + [regex]::Escape($script:ZePierw) + '$'); 'e-mail -> [x]' = ($t -match '(?m)^cytat: Moc 800 W, pisze \[x\]$' -and $t -notmatch '@')
+      'nie znaleziono na koncu' = $t -match '(?m)^nie znaleziono: instrukcji PDF$'; 'commit _k_odp.md - RC: 0 - CZAS: n - KARTA' = $log -match '_k_odp\.md - RC: 0 - CZAS: \d+ - KARTA' }
+    Warunki $war ("r={0} · eol='{1}' · 1. linia '{2}' · status '{3}' · log '{4}'" -f $r, $eol, @($t -split "`n")[0], ([regex]::Match($t, '(?m)^status: .*$').Value), $log) }
   'T52 SIEC zla karta: LICZBY / twierdzenie > 140 / cyrylica w slowie / brak nie znaleziono / token -> koperta RC: 1 karta-zla z powodem, tresci modelu nie ma' = {
     $zle = [ordered]@{
       'a' = @("LICZBY: a=1`nTAJNE_A`n", 'klucz-nieznany')
@@ -1231,10 +1236,16 @@ $script:Tory = [ordered]@{
     $ok = 0; $i = 0
     foreach ($z in $zle.Keys) { $i++; $w = Start-Toru "t52$z"; $w.Ctx.Maszyna = 'ramie1'
       Dom-Plik $w 'od_domu/KARTA.md' "# KARTA`nMODEL: haiku`nLIMIT: 6/h`nNARZEDZIA: WebFetch, Write(odpowiedz.md)`n" $true
-      $script:OdpTest = $zle[$z][0]; Dom-Plik $w "od_domu/20261206-230${i}_z$z.md" "OD: dom`nZadanie: x`n" $true; $r = Invoke-Bieg $w.Ctx; $t = Odp-Listu $w "20261206-230${i}_z$z"
+      $script:OdpTest = $zle[$z][0]; Dom-Plik $w "od_domu/20261206-230${i}_z$z.md" "OD: dom`nZadanie: x`n" $true; $r = Invoke-Bieg $w.Ctx; $t = (Odp-Listu $w "20261206-230${i}_z$z") -replace "`r", ''   # §24.20: CRLF z checkoutu na Windows
       Pisz "    T52 ${z}: $r · $(@($t -split "`n")[1])"
-      if ($r -eq 'ODPOWIEDZ' -and $t -match '^LIST: \S+ · RC: 1 · ' -and $t -match ('(?m)^UWAGA: karta-zla \(' + [regex]::Escape($zle[$z][1]) + '\)$') -and $t -notmatch 'TAJNE|ghp_') { $ok++ } }
+      if ($r -eq 'ODPOWIEDZ' -and $t -match '^LIST: \S+ · RC: 1 · ' -and $t -match ('(?m)^UWAGA: karta-zla \(' + [regex]::Escape($zle[$z][1]) + '\)$') -and $t -notmatch 'TAJNE|ghp_') { $ok++ }
+      elseif (-not $script:Powod) { $script:Powod = "T52 ${z}: oczekiwane RC: 1 + UWAGA: karta-zla ($($zle[$z][1])) bez TAJNE/ghp_ · dostane r=$r · 1. linia '$(@($t -split "`n")[0])' · 2. linia '$(@($t -split "`n")[1])'" } }
     $ok -eq $zle.Count }
+}
+# §24.20 (matka 07.12 18:35 „popraw”): tor, ktory pada, mowi jedna linia, co oczekiwane i co dostal - pierwszy niespelniony warunek + dane
+function Warunki($war, [string]$dane) {
+  foreach ($n in $war.Keys) { if (-not $war[$n]) { $script:Powod = "oczekiwane: $n · dostane: $dane"; return $false } }
+  $true
 }
 function Uruchom-Testy {
   $script:Cisza = $true
@@ -1251,10 +1262,14 @@ function Uruchom-Testy {
   else { Write-Host 'UWAGA: brak ssh-keygen - tory z listem podpisanym zawioda' }
   $script:Ok = 0
   foreach ($n in $script:Tory.Keys) {
-    $wynik = $false
-    try { $wynik = [bool](& $script:Tory[$n] | Select-Object -Last 1) } catch { Write-Host ("  wyjatek: " + $_.Exception.Message) }
+    $wynik = $false; $script:Powod = ''; $script:OstatniPisz = ''
+    try { $wynik = [bool](& $script:Tory[$n] | Select-Object -Last 1) } catch { $script:Powod = 'wyjatek: ' + $_.Exception.Message }
     if ($wynik) { $script:Ok++ }
     Write-Host ('{0}  {1}' -f $(if ($wynik) { 'OK  ' } else { 'ZLE ' }), $n)
+    if (-not $wynik) {   # §24.20: jedna linia powodu (bez niej nastepna proba jest slepa); dlugie dane przyciete
+      $pw = if ($script:Powod) { $script:Powod } elseif ($script:OstatniPisz) { 'ostatnia linia toru: ' + $script:OstatniPisz.Trim() } else { 'tor nie podal powodu' }
+      $pw = ($pw -replace '[\r\n]+', ' / ' -replace 'gh[pousr]_\w{20,}|github_pat_\w+', '[x]'); if ($pw.Length -gt 400) { $pw = $pw.Substring(0, 400) + '...' }
+      Write-Host ('      POWOD: ' + $pw) }
   }
   $script:ModelStub = $null
   Write-Host ('TORY: {0}/{1}' -f $script:Ok, $script:Tory.Count)
