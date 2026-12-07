@@ -3,7 +3,7 @@
  PowerShell 5.1. Uzycie:
    rozrusznik.ps1 -Maszyna ramie2 -Klon C:\KRONOS_rozrusznik\klon [-Galaz eksperyment/przeplyw] [-Skrzynka ramie2]
    rozrusznik.ps1 -Maszyna pracownia -Klon C:\KRONOS_rozrusznik\klon -Galaz prywatna -Skrzynka kanon/skrzynki/pracownia
-   rozrusznik.ps1 -Test     (52 torow na repo tymczasowych; bez sieci, bez modelu)
+   rozrusznik.ps1 -Test     (53 torow na repo tymczasowych; bez sieci, bez modelu)
  Rdzen: fetch -> nowy list w <skrzynka>/od_domu -> dowod nadawcy -> jedno claude -p -> odpowiedz do <skrzynka>/do_domu.
  CZYNY (zl91 krok 2): list z liniami CZYN: wykonuje kod, nie model - tylko BUDUJ/DRZEWO/WLEJ/DRUK z linii CZYNY: w KARCIE (bez niej martwe).
  ODNOW (zl91 §12, NIEAKTYWNY): czyn podmienia <Dom>/rozrusznik.ps1 albo kolejka_puls.ps1 blobem z galezi skrzynki po komplecie torow; martwy bez ODNOW w linii CZYNY: KARTY.
@@ -629,7 +629,8 @@ function Przetworz-List([string]$sc, [string]$tresc, [string]$sha, $k, $st) {
     Wyslij "${stamp}_${baza}_odp.md" $tekst @($sc); return 'ODPOWIEDZ'
   }
   $n++; $powod = if ($w.rc -ne 0) { if ($w.powod) { $w.powod } else { 'rc' } } else { 'brak pliku' }
-  $tekst = "RC: {0} · LIST: {1} · BEZ ODPOWIEDZI ({2})" -f $w.rc, $nazwa, $powod
+  $klasa = Klasa-Bledu $w.rc $wd
+  $tekst = "RC: {0} · LIST: {1} · BEZ ODPOWIEDZI ({2}) · KLASA: {3}" -f $w.rc, $nazwa, $powod, $klasa
   foreach ($pl in 'claude_err.txt', 'claude_out.txt') {     # ogon wyjscia claude -p: bez niego rc=1 jest z repo nieczytelne (25.11, list 001)
     $pp = Join-Path $wd $pl; if (-not (Test-Path $pp)) { continue }
     $og = @((Czytaj $pp) -split "`r?`n" | Where-Object { $_.Trim() } | Select-Object -Last 5 | ForEach-Object {
@@ -637,15 +638,27 @@ function Przetworz-List([string]$sc, [string]$tresc, [string]$sha, $k, $st) {
       if ($l.Length -gt 200) { $l.Substring(0, 200) } else { $l } })
     foreach ($l in $og) { $tekst += "`nUWAGA: $pl · $l" }
   }
-  if (Brama-T2 $tekst) { $tekst = "RC: {0} · LIST: {1} · BEZ ODPOWIEDZI ({2}) · ogon wyjscia odbity przez brame" -f $w.rc, $nazwa, $powod }
+  if (Brama-T2 $tekst) { $tekst = "RC: {0} · LIST: {1} · BEZ ODPOWIEDZI ({2}) · KLASA: {3} · ogon wyjscia odbity przez brame" -f $w.rc, $nazwa, $powod, $klasa }
   $tekst = Z-Oknem $tekst $okno
-  Pamiec-Po $nazwa ('{0} proba {1}/3' -f $(if ($n -ge 3) { 'PORZUCONY' } else { 'BLAD-MODELU' }), $n) @("model rc=$($w.rc) ($powod)") $k
+  Pamiec-Po $nazwa ('{0} proba {1}/3' -f $(if ($n -ge 3) { 'PORZUCONY' } else { 'BLAD-MODELU' }), $n) @("model rc=$($w.rc) ($powod, $klasa)") $k
+  $opis = ' - BEZ ODPOWIEDZI - RC: {0} - KLASA: {1} - PROBA: {2}/3' -f $w.rc, $klasa, $n   # §24.21: powod w metadanych commita - plik _bN sito zawsze odbija, wiec dom go nie czyta
   if ($n -ge 3) {
     Meld ("PORZUCONY list {0} po 3 probach" -f $nazwa); $st.przetworzone = @($st.przetworzone) + "$sha|PORZUCONY"; Zapisz-Stan $st
-    Wyslij "${stamp}_${baza}_b$n.md" $tekst @($sc); return 'PORZUCONY'
+    Wyslij "${stamp}_${baza}_b$n.md" $tekst @($sc) $opis; return 'PORZUCONY'
   }
   $st.proby = @($st.proby) + ("{0}|{1}|{2}" -f $sha, $n, $t); Zapisz-Stan $st
-  Wyslij "${stamp}_${baza}_b$n.md" $tekst @(); 'BLAD-MODELU'
+  Wyslij "${stamp}_${baza}_b$n.md" $tekst @() $opis; 'BLAD-MODELU'
+}
+
+# zl91 §24.21 (matka 07.12 21:10 „popraw”): klasa bledu modelu jednym slowem ze stalej listy - z rc i wzorcow wyjscia claude -p, nigdy z jego tresci
+function Klasa-Bledu([int]$rc, [string]$wd) {
+  if ($rc -eq 124) { return 'czas' }; if ($rc -eq 127) { return 'brak-claude' }
+  $o = ''; foreach ($pl in 'claude_out.txt', 'claude_err.txt') { $pp = Join-Path $wd $pl; if (Test-Path $pp) { $o += (Czytaj $pp) + "`n" } }
+  if ($o -match '(?i)max[ _-]?turns') { return 'max-tur' }
+  if ($o -match '(?i)usage limit|rate[ _-]?limit|\b429\b|overloaded') { return 'limit-konta' }
+  if ($o -match '(?i)not logged in|/login|authenticat|\b401\b|invalid api key') { return 'logowanie' }
+  if ($rc -eq 0) { return 'brak-pliku' }
+  'rc'
 }
 
 # ---------- MOST (zl91 §24.7; slowo tworcy 03.12 19:5x „Tak 1-5”): bez modelu - nowy blok w pliku mostu -> znacznik dla okna z ekranem ----------
@@ -795,7 +808,7 @@ function Invoke-Bieg($c) {
   try { Bieg-Wew } finally { Remove-Item $lock -Force -ErrorAction SilentlyContinue }
 }
 
-# ---------- -Test: 52 torow na repo lokalnych ----------
+# ---------- -Test: 53 torow na repo lokalnych ----------
 function Git-Cicho([string[]]$a) { & git @a 2>&1 | Out-Null }
 function Nowy-Swiat([string]$nazwa) {
   $d = Join-Path $script:Korzen $nazwa; $gl = 'eksperyment/przeplyw'
@@ -1241,6 +1254,23 @@ $script:Tory = [ordered]@{
       if ($r -eq 'ODPOWIEDZ' -and $t -match '^LIST: \S+ · RC: 1 · ' -and $t -match ('(?m)^UWAGA: karta-zla \(' + [regex]::Escape($zle[$z][1]) + '\)$') -and $t -notmatch 'TAJNE|ghp_') { $ok++ }
       elseif (-not $script:Powod) { $script:Powod = "T52 ${z}: oczekiwane RC: 1 + UWAGA: karta-zla ($($zle[$z][1])) bez TAJNE/ghp_ · dostane r=$r · 1. linia '$(@($t -split "`n")[0])' · 2. linia '$(@($t -split "`n")[1])'" } }
     $ok -eq $zle.Count }
+  'T53 SIEC bez karty: model rc=1 bez odpowiedz.md (max turns) / rc=124 / rc=0 bez pliku -> _bN, KLASA jednym slowem w kopercie i w commicie (BEZ ODPOWIEDZI - RC - KLASA - PROBA), bez tresci wyjscia; proba z dysku liczy dalej' = {
+    $przyp = [ordered]@{ 'm' = @(1, "Error: Reached max turns (8)`nTAJNE_OUT`n", 'max-tur'); 'c' = @(124, '', 'czas'); 'p' = @(0, "TAJNE_OUT`n", 'brak-pliku') }
+    $ok = 0; $i = 0
+    foreach ($z in $przyp.Keys) { $i++; $w = Start-Toru "t53$z"; $w.Ctx.Maszyna = 'ramie1'
+      Dom-Plik $w 'od_domu/KARTA.md' "# KARTA`nMODEL: haiku`nLIMIT: 6/h`nNARZEDZIA: WebFetch, WebSearch, Write(odpowiedz.md)`n" $true
+      $script:T53 = $przyp[$z]
+      $script:ModelStub = { param($x) $script:Wywolania++; if ($script:T53[1]) { Zapisz-Plik (Join-Path $x.workdir 'claude_out.txt') $script:T53[1] }; @{ rc = $script:T53[0]; powod = $(if ($script:T53[0] -eq 124) { 'czas' } else { '' }) } }
+      Dom-Plik $w "od_domu/20261207-210${i}_b$z.md" "OD: dom`nZadanie: x`n" $true; $r = Invoke-Bieg $w.Ctx
+      $f = @(Pliki-Dom $w 'do_domu' | Where-Object { $_.Name -like "*_20261207-210${i}_b${z}_b1.md" })[0]; $t = if ($f) { (Czytaj $f.FullName) -replace "`r", '' } else { '' }
+      $log = (& git -C $w.Remote log -3 --format=%s "refs/heads/$($w.G)") -join ' | '
+      Pisz "    T53 ${z}: $r · $(@($t -split "`n")[0]) · log '$log'"
+      $kl = [regex]::Escape($przyp[$z][2])
+      $war = [ordered]@{ 'bieg BLAD-MODELU' = $r -eq 'BLAD-MODELU'; 'plik _b1.md' = [bool]$f; "koperta KLASA: $($przyp[$z][2])" = $t -match ('^RC: ' + $przyp[$z][0] + ' · LIST: \S+ · BEZ ODPOWIEDZI \(.*\) · KLASA: ' + $kl)
+        'commit _b1.md - BEZ ODPOWIEDZI - RC - KLASA - PROBA: 1/3' = $log -match ('_b1\.md - BEZ ODPOWIEDZI - RC: ' + $przyp[$z][0] + ' - KLASA: ' + $kl + ' - PROBA: 1/3'); 'tresci wyjscia brak w commicie' = $log -notmatch 'TAJNE' }
+      if (Warunki $war ("T53 ${z}: r=$r · plik '$(if ($f) { $f.Name })' · 1. linia '$(@($t -split "`n")[0])' · log '$log'")) { $ok++ } elseif ($i -lt $przyp.Count) { $pw = $script:Powod } }
+    if ($pw -and -not $script:Powod) { $script:Powod = $pw }
+    $ok -eq $przyp.Count }
 }
 # §24.20 (matka 07.12 18:35 „popraw”): tor, ktory pada, mowi jedna linia, co oczekiwane i co dostal - pierwszy niespelniony warunek + dane
 function Warunki($war, [string]$dane) {
