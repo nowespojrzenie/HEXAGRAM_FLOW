@@ -140,3 +140,6 @@ PRÓBA SIECI r1 · tryb pelna · odczyt C:/Windows/win.ini ODMÓWIONY (brak narz
 
 ## ZWROTKA 06.12 (4 listy zwiadu położone)
 ramie1/od_domu: 2101 OUKITEL (adf331a9), 2102 film M7DZS0WnrGA (a52c8316), 2103 ceny kursów (ea1e7767), 2104 prawo TCZK (eb7f4163); treść z KRONOS bez zmian; commit fa4802e. Odpowiedzi z do_domu/ odbiera Świat zl70. Stoję.
+
+## ZWROTKA 07.12 (list allegro_stacja_zasilania wystawiony)
+ramie1/od_domu/20261207-0611_allegro_stacja_zasilania.md (431bcc51, commit 9bbead3): 6 pozycji po 3 oferty z allegro.pl, tylko odczyt; zwrot w 3 kartach cz1–cz3. Na zlecenie matki (stała zgoda twórcy 06.12). Odpowiedzi odbiera zl70. Stoję.
