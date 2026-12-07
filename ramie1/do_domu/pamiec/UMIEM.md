@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-04 13:05 · 20261204-1202_furgonetka_i_inpost.md · Gdy miejsce zwrotu w liscie rozni sie od KARTA.md albo lista wymaga commita w katalogu bez git, zglos to w odpowiedz.md przed reszta listu.
 - 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · Przed startem sprawdz w sesji, czy WebSearch/WebFetch sa dostepne; gdy nie, zapisz STATUS: nie wykonany z lista brakujacych krokow i nie 
 - 2026-12-04 13:07 · 20261204-1203_agent_kupuje_w_sklepie.md · Rozbieznosc miejsca zwrotu (list vs KARTA vs polecenie) i podpis commita w katalogu bez git zglaszaj w odpowiedz.md przed reszta listu.
 - 2026-12-04 13:09 · 20261204-1204_modele_chinskie_i_dostrajanie.md · Przed startem sprawdz, czy WebSearch i WebFetch sa w zestawie narzedzi sesji; gdy ich brak, zapisz STATUS: nie wykonany z lista br
@@ -39,3 +38,4 @@
 - 2026-12-06 23:28 · 20261206-2104_prawo_TCZK_zl99.md · model rc=0 (brak pliku)
 - 2026-12-06 23:38 · 20261206-2104_prawo_TCZK_zl99.md · model rc=0 (brak pliku)
 - 2026-12-07 07:15 · 20261207-0611_allegro_stacja_zasilania.md · model rc=0 (brak pliku)
+- 2026-12-07 07:25 · 20261207-0611_allegro_stacja_zasilania.md · model rc=0 (brak pliku)
