@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-04 13:13 · 20261204-1206_lista_filmow.md · gdy w zestawie narzedzi sesji brakuje WebSearch lub WebFetch, zapisz od razu STATUS: nie wykonany z lista brakujacych krokow, bez prob obejscia.
 - 2026-12-04 13:13 · 20261204-1206_lista_filmow.md · rozbieznosc miejsca zwrotu (list, KARTA, polecenie) oraz wymog commita w katalogu bez git zglaszaj na poczatku odpowiedz.md; nie pisz do do_domu be
 - 2026-12-04 14:03 · 20261204-1207_konkurencja_GEO.md · Przed startem sprawdzaj zestaw narzedzi sesji (WebSearch/WebFetch) i miejsce zwrotu w KARTA oraz w liscie; rozbieznosci zglaszaj na poczatku odp
 - 2026-12-04 14:03 · 20261204-1207_konkurencja_GEO.md · Gdy list wymaga commita w katalogu bez git albo zwrotu poza NARZEDZIA z KARTA, nie wykonuj zapisu poza odpowiedz.md; zglos to i czekaj na decyzj
@@ -39,3 +38,4 @@
 - 2026-12-07 14:14 · 20261207-1258_przetwornica_i_stacja_allegro_olx.md · model rc=0 (brak pliku)
 - 2026-12-07 14:24 · 20261207-1258_przetwornica_i_stacja_allegro_olx.md · model rc=0 (brak pliku)
 - 2026-12-07 19:49 · 20261207-1846_model_Bezosa.md · model rc=0 (brak pliku)
+- 2026-12-07 20:01 · 20261207-1846_model_Bezosa.md · model rc=0 (brak pliku)
