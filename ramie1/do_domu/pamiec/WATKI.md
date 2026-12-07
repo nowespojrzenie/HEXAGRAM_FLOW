@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-06 21:56 · 20261206-2101_instrukcja_OUKITEL_800W.md · BLAD-MODELU proba 1/3 · skrypt eb04421b
 - 2026-12-06 22:07 · 20261206-2101_instrukcja_OUKITEL_800W.md · BLAD-MODELU proba 2/3 · skrypt eb04421b
 - 2026-12-06 22:17 · 20261206-2101_instrukcja_OUKITEL_800W.md · ODPOWIEDZ · skrypt eb04421b
 - 2026-12-06 22:18 · 20261206-2102_film_M7DZS0WnrGA.md · BLAD-MODELU proba 1/3 · skrypt eb04421b
@@ -24,3 +23,4 @@
 - 2026-12-07 19:49 · 20261207-1846_model_Bezosa.md · BLAD-MODELU proba 1/3 · skrypt eb04421b
 - 2026-12-07 20:01 · 20261207-1846_model_Bezosa.md · BLAD-MODELU proba 2/3 · skrypt 324cdffa
 - 2026-12-07 20:10 · 20261207-1846_model_Bezosa.md · PORZUCONY proba 3/3 · skrypt 324cdffa
+- 2026-12-07 20:12 · 20261207-1849_model_Bezosa_uzupelnienie.md · BLAD-MODELU proba 1/3 · skrypt 324cdffa
