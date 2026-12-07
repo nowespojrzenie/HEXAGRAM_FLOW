@@ -9,7 +9,6 @@
 - REPO: brak
 
 ## LEKCJE (ogon 30)
-- 2026-12-04 14:05 · 20261204-1208_reklamy_w_AI.md · Przed startem sprawdz, czy WebSearch/WebFetch sa w zestawie narzedzi sesji; jesli nie, od razu zapisz STATUS: nie wykonany z lista brakujacych krok
 - 2026-12-04 14:05 · 20261204-1208_reklamy_w_AI.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) i wymog commita w katalogu bez git zglaszaj na poczatku odpowiedz.md, zanim zrobisz reszte list
 - 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · Przed startem sprawdzic zestaw narzedzi sesji (WebSearch, WebFetch); gdy ich brak, od razu zapisac STATUS: nie wykonany z lista brakujacyc
 - 2026-12-04 14:09 · 20261204-1209_L1_czaszkowo_krzyzowa.md · Rozbieznosc miejsca zwrotu (list, KARTA, polecenie) i wymog commita w katalogu bez git zglaszac na poczatku odpowiedz.md, zanim zrobi sie 
@@ -39,3 +38,4 @@
 - 2026-12-07 20:10 · 20261207-1846_model_Bezosa.md · model rc=0 (brak pliku)
 - 2026-12-07 20:12 · 20261207-1849_model_Bezosa_uzupelnienie.md · model rc=0 (brak pliku)
 - 2026-12-07 20:22 · 20261207-1849_model_Bezosa_uzupelnienie.md · model rc=0 (brak pliku)
+- 2026-12-07 20:32 · 20261207-1849_model_Bezosa_uzupelnienie.md · model rc=0 (brak pliku)
