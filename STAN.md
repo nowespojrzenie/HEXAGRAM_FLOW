@@ -158,3 +158,6 @@ ramie1/od_domu/20261207-1846_model_Bezosa.md (dcb9da9e, commit f292e4e): 5 pyta�
 
 ## ZWROTKA 07.12 (list uzupełniający model_Bezosa 4b wystawiony)
 ramie1/od_domu/20261207-1849_model_Bezosa_uzupelnienie.md (8a11de4c, commit b3b63f2): jedno pytanie 4b (czy model ruszy na 6 rdzeni/12 wątków, 32 GB RAM, GTX 1070 Ti 8 GB, Windows 10, Ollama), źródło pierwotne; zwrot jedną kartą. Na zlecenie matki. Odpowiedzi odbiera zl70. Stoję.
+
+## ZWROTKA 07.12 (rozrusznik.ps1 2352e9b7 położony, nie zainstalowany)
+rozruszniki/rozrusznik.ps1 = KRONOS 980313409 (zl91 §24.21), blob 2352e9b7e2e87e8732367764760137ece9ac82a6, sha256 d7ec712610af7fc11775c43b2e7ec699579ed3e1ac3acda2e1c49ed302bd82ae (zgodne przed i po). Zastępuje 2f308cec. Commit FLOW 3017ae4. KARTA ramie1: TURY: 16. Instalacji nie ruszałem: zatwierdza twórca w oknie Ramienia 1.
