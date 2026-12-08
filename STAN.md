@@ -161,3 +161,10 @@ ramie1/od_domu/20261207-1849_model_Bezosa_uzupelnienie.md (8a11de4c, commit b3b6
 
 ## ZWROTKA 07.12 (rozrusznik.ps1 2352e9b7 położony, nie zainstalowany)
 rozruszniki/rozrusznik.ps1 = KRONOS 980313409 (zl91 §24.21), blob 2352e9b7e2e87e8732367764760137ece9ac82a6, sha256 d7ec712610af7fc11775c43b2e7ec699579ed3e1ac3acda2e1c49ed302bd82ae (zgodne przed i po). Zastępuje 2f308cec. Commit FLOW 3017ae4. KARTA ramie1: TURY: 16. Instalacji nie ruszałem: zatwierdza twórca w oknie Ramienia 1.
+
+## ZWROTKA 08.12 15:3x (ponowione listy dla Ramienia 1)
+1. Wystawione: 20261208-1528_model_Bezosa.md (b2725873) i 20261208-1528_model_Bezosa_uzupelnienie.md (f5dc5f02), commit 085e2d2.
+2. Treść pytań bez zmian z oryginałów 07.12 (1846, 1849); zmieniona tylko linia „Zwrot:”.
+3. Nowa linia: „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.” — bez ścieżki do_domu/ (rozrusznik 2352e9b7 pozwala modelowi pisać tylko do odpowiedz.md). Reguła obowiązuje we wszystkich następnych listach.
+4. przetwornica_i_stacja nie ponawiana (odpowiedź przyszła innymi kartami); KARTA ramie1 bez zmian (TURY 16).
+5. Kart odpowiedzi nie czytam; odbiera Świat zl70. Stoję.
