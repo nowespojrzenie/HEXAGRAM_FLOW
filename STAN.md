@@ -1,7 +1,9 @@
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
 - odpowiedzi R1 na model_Bezosa (+uzupełnienie), 2 pliki _odp z 16:30/16:32 · stoi na: matka + zl70 (sito odrzuciło jako surową odpowiedź, sprawdzają przyczynę) · zwalnia: „ruszaj” matki · potem: mój ruch = nowy list dopiero na „ruszaj”, bez ścieżki zwrotu (linia „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.”); odpowiedzi nie czytam ani nie przenoszę
-- list wycena_wtyczka_WP (zl70, 8 pytań; KRONOS kanon/plany/zrodla/LIST_ramie1_2026-12-08_wycena_wtyczka_WP.md) do ramie1/od_domu · czeka na: „ruszaj” matki (jej „czekaj” z 17:10 i 17:58 obowiązuje; prośba zl70 to nie „ruszaj”) · zwalnia: „ruszaj” matki · potem: położyć bez zmiany treści, z linią „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.” (jeśli list ma inną linię zwrotu — zgłosić matce, nie poprawiać sam)
+- 3 listy z „ruszaj” matki 20:10 (furgonetka_i_inpost + UZUPEŁNIENIE 08.12; wycena_wtyczka_WP; wtyczki_AI_rynek) — NIE położone · czeka na: matka (decyzja, zob. niżej) · zwalnia: jej odpowiedź w DO_MATKI · potem: położyć bez zmiany treści to, co wskaże
+  · furgonetka_i_inpost: kończy się pytaniami + „Zwrot: `ramie1/do_domu/…`”, bez prośby o odpowiedź wyłącznie kartą zwiadu → wstrzymany wg jej reguły (zgłoszone DO: okno-autor)
+  · wycena_wtyczka_WP i wtyczki_AI_rynek: proszą o kartę 5-polową, ALE z linią „Zwrot: … `ramie1/do_domu/…`” — to ta ścieżka, którą jej reguła z 08.12 (przyczyna BEZ ODPOWIEDZI) każe usuwać „dziś i odtąd zawsze”; poprawka zl91 11f20def5 niezainstalowana na R1 → wstrzymane do jej rozstrzygnięcia (położyć jak jest czy zmienić linię zwrotu)
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
 - imię twórcy w starszych odpowiedziach Ramienia 2 (ramie2/do_domu/, publiczny FLOW) · stoi na: twórca · zwalnia: jego „tak” · potem: zwykły commit z zamianą na %USERPROFILE%, bez przepisywania historii
 
