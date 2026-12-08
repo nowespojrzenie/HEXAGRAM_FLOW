@@ -1,3 +1,9 @@
+## WĘZŁY W TOKU
+(stan 08.12; tylko to, co naprawdę otwarte)
+- odpowiedzi R1 na model_Bezosa (+uzupełnienie), 2 pliki _odp z 16:30/16:32 · stoi na: matka + zl70 (sito odrzuciło jako surową odpowiedź, sprawdzają przyczynę) · zwalnia: „ruszaj” matki · potem: mój ruch = nowy list dopiero na „ruszaj”, bez ścieżki zwrotu (linia „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.”); odpowiedzi nie czytam ani nie przenoszę
+- zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
+- imię twórcy w starszych odpowiedziach Ramienia 2 (ramie2/do_domu/, publiczny FLOW) · stoi na: twórca · zwalnia: jego „tak” · potem: zwykły commit z zamianą na %USERPROFILE%, bez przepisywania historii
+
 # STAN (dom, zlecenie 73) — zwrotka test_modeli
 1. Odpowiedź Ramienia 1: BRAK — `ramie1/do_domu/` zawiera tylko `.gitkeep` (ostatni pull 21:08:39 UTC).
 2. Zlecenie `test_modeli` wypchnięte 20:38:26 UTC (a352429); nasłuch 15 obrotów co 120 s, do 21:08 UTC.
@@ -168,3 +174,6 @@ rozruszniki/rozrusznik.ps1 = KRONOS 980313409 (zl91 §24.21), blob 2352e9b7e2e87
 3. Nowa linia: „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.” — bez ścieżki do_domu/ (rozrusznik 2352e9b7 pozwala modelowi pisać tylko do odpowiedz.md). Reguła obowiązuje we wszystkich następnych listach.
 4. przetwornica_i_stacja nie ponawiana (odpowiedź przyszła innymi kartami); KARTA ramie1 bez zmian (TURY 16).
 5. Kart odpowiedzi nie czytam; odbiera Świat zl70. Stoję.
+
+## ZWROTKA 08.12 17:1x (węzły w toku)
+Sekcja „WĘZŁY W TOKU” założona na górze STAN.md (3 węzły: odpowiedzi R1 model_Bezosa, zgoda Ramienia 2, imię w starych odpowiedziach Ramienia 2). Zamknięte usunięte: instalacja rozrusznika 2352e9b7 (TORY 53/53), próba sieci, listy zwiadu z 06–07.12 wystawione. Nowych listów nie wystawiam do „ruszaj” matki. Stoję.
