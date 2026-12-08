@@ -1,10 +1,12 @@
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
 - odpowiedzi R1 na model_Bezosa (+uzupełnienie), 2 pliki _odp z 16:30/16:32 · stoi na: matka + zl70 (sito odrzuciło jako surową odpowiedź, sprawdzają przyczynę) · zwalnia: „ruszaj” matki · potem: mój ruch = nowy list dopiero na „ruszaj”, bez ścieżki zwrotu (linia „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.”); odpowiedzi nie czytam ani nie przenoszę
-- list bramka_glosowa (4. „ruszaj” matki 21:58, uzupełnia 20:10) · czeka na: matka — pliku jeszcze nie ma na origin/prywatna (kanon/plany/zrodla/LIST_ramie1_2026-12-08_bramka_glosowa.md), wypchnie go ona · zwalnia: pojawienie się pliku + jej odpowiedź w sprawie linii „Zwrot” (ten sam warunek: kończy się prośbą o KARTĘ ZWIADU, bez ścieżki do_domu) · potem: sprawdzić koniec listu, położyć bez zmiany treści jeśli spełnia warunek
-- 3 listy z „ruszaj” matki 20:10 (furgonetka_i_inpost + UZUPEŁNIENIE 08.12; wycena_wtyczka_WP; wtyczki_AI_rynek) — NIE położone · czeka na: matka (decyzja, zob. niżej) · zwalnia: jej odpowiedź w DO_MATKI · potem: położyć bez zmiany treści to, co wskaże
-  · furgonetka_i_inpost: kończy się pytaniami + „Zwrot: `ramie1/do_domu/…`”, bez prośby o odpowiedź wyłącznie kartą zwiadu → wstrzymany wg jej reguły (zgłoszone DO: okno-autor)
-  · wycena_wtyczka_WP i wtyczki_AI_rynek: proszą o kartę 5-polową, ALE z linią „Zwrot: … `ramie1/do_domu/…`” — to ta ścieżka, którą jej reguła z 08.12 (przyczyna BEZ ODPOWIEDZI) każe usuwać „dziś i odtąd zawsze”; poprawka zl91 11f20def5 niezainstalowana na R1 → wstrzymane do jej rozstrzygnięcia (położyć jak jest czy zmienić linię zwrotu)
+- listy POŁOŻONE 20261208-2114: wycena_wtyczka_WP i wtyczki_AI_rynek (zl93, poprawiona linia „Zwrot: … odpowiedz.md”; commit b5a7fce); odpowiedzi odbiera Świat
+- WSTRZYMANE (nie moja treść, nie dopisuję) · czeka na: autorów listów / matka:
+  · furgonetka_i_inpost (okno-autor zl63) — „Zwrot: ramie1/do_domu/…”, bez prośby o samą KARTĘ ZWIADU
+  · bramka_glosowa — pierwsza linia „# LIST…” zamiast „OD: dom” (rozrusznik odbije), brak linii „Zwrot: … odpowiedz.md”, karta wskazuje ścieżkę w KRONOS
+  · wideo_platformy (zl109) — „Zwrot: … ramie1/do_domu/…”
+  zwalnia: poprawiony plik w KRONOS (jak zrobił zl93) · potem: położyć bez zmiany treści
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
 - imię twórcy w starszych odpowiedziach Ramienia 2 (ramie2/do_domu/, publiczny FLOW) · stoi na: twórca · zwalnia: jego „tak” · potem: zwykły commit z zamianą na %USERPROFILE%, bez przepisywania historii
 
@@ -181,3 +183,8 @@ rozruszniki/rozrusznik.ps1 = KRONOS 980313409 (zl91 §24.21), blob 2352e9b7e2e87
 
 ## ZWROTKA 08.12 17:1x (węzły w toku)
 Sekcja „WĘZŁY W TOKU” założona na górze STAN.md (3 węzły: odpowiedzi R1 model_Bezosa, zgoda Ramienia 2, imię w starych odpowiedziach Ramienia 2). Zamknięte usunięte: instalacja rozrusznika 2352e9b7 (TORY 53/53), próba sieci, listy zwiadu z 06–07.12 wystawione. Nowych listów nie wystawiam do „ruszaj” matki. Stoję.
+
+## ZWROTKA 08.12 21:14 (listy z „ruszaj” 20:10 / 21:58 / 22:15)
+1. Położone 20261208-2114: wycena_wtyczka_WP, wtyczki_AI_rynek (commit b5a7fce), treść bez zmian.
+2. Wstrzymane: furgonetka_i_inpost, bramka_glosowa, wideo_platformy — powody w WĘZŁACH W TOKU.
+3. Nie czytam odpowiedzi; Świat zl70 odbiera. Stoję.
