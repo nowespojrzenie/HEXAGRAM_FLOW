@@ -1,12 +1,7 @@
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
-- odpowiedzi R1 na model_Bezosa (+uzupełnienie), 2 pliki _odp z 16:30/16:32 · stoi na: matka + zl70 (sito odrzuciło jako surową odpowiedź, sprawdzają przyczynę) · zwalnia: „ruszaj” matki · potem: mój ruch = nowy list dopiero na „ruszaj”, bez ścieżki zwrotu (linia „Zwrot: zapisz KARTĘ ZWIADU w pliku odpowiedz.md i zakończ.”); odpowiedzi nie czytam ani nie przenoszę
-- listy POŁOŻONE 20261208-2114: wycena_wtyczka_WP i wtyczki_AI_rynek (zl93, poprawiona linia „Zwrot: … odpowiedz.md”; commit b5a7fce); odpowiedzi odbiera Świat
-- WSTRZYMANE (nie moja treść, nie dopisuję) · czeka na: autorów listów / matka:
-  · furgonetka_i_inpost (okno-autor zl63) — „Zwrot: ramie1/do_domu/…”, bez prośby o samą KARTĘ ZWIADU
-  · bramka_glosowa — pierwsza linia „# LIST…” zamiast „OD: dom” (rozrusznik odbije), brak linii „Zwrot: … odpowiedz.md”, karta wskazuje ścieżkę w KRONOS
-  · wideo_platformy (zl109) — „Zwrot: … ramie1/do_domu/…”
-  zwalnia: poprawiony plik w KRONOS (jak zrobił zl93) · potem: położyć bez zmiany treści
+- listy POŁOŻONE 20261209-0915: furgonetka_i_inpost, bramka_glosowa (+ pytanie 6 matki), wideo_platformy (tylko koperta: OD: dom + „Zwrot: zapisz KARTĘ ZWIADU … w pliku odpowiedz.md i zakończ.”; commit d85fd9e) · czeka na: Ramię 1 (odbiór) + zl70 (odbiór kart)
+- odpowiedzi R1 na wszystkie dotychczasowe listy 07–08.12 (model_Bezosa x2, wycena_wtyczka_WP, wtyczki_AI_rynek): same nagłówki 170–181 B, RC: 1 → bez treści (także na listy z poprawioną linią Zwrot) · stoi na: matka + zl91 (poprawka 11f20def5 niezainstalowana na R1) · zwalnia: instalacja poprawki / diagnoza RC:1 · potem: ponowić listy dopiero na „ruszaj”
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
 - imię twórcy w starszych odpowiedziach Ramienia 2 (ramie2/do_domu/, publiczny FLOW) · stoi na: twórca · zwalnia: jego „tak” · potem: zwykły commit z zamianą na %USERPROFILE%, bez przepisywania historii
 
@@ -188,3 +183,10 @@ Sekcja „WĘZŁY W TOKU” założona na górze STAN.md (3 węzły: odpowiedzi 
 1. Położone 20261208-2114: wycena_wtyczka_WP, wtyczki_AI_rynek (commit b5a7fce), treść bez zmian.
 2. Wstrzymane: furgonetka_i_inpost, bramka_glosowa, wideo_platformy — powody w WĘZŁACH W TOKU.
 3. Nie czytam odpowiedzi; Świat zl70 odbiera. Stoję.
+
+## ZWROTKA 09.12 (FLOW 09.12: położone / tętno / odpowiedzi)
+1. Położone 0915 (d85fd9e): furgonetka_i_inpost, bramka_glosowa (+ pyt. 6), wideo_platformy; zmieniona tylko koperta.
+2. Tętno R1: ostatni wpis TETNO.md 09.12 00:00, wersja=bf9fb93b, biegi=797, listy=4, wynik=BRAK (07.12 eb04421b, 08.12 324cdffa — wersja zmienia się co dobę).
+3. Odpowiedzi na listy z 21:14 (wycena_wtyczka_WP 22:19, wtyczki_AI_rynek 22:16): są, ale to 2-liniowe nagłówki 178–181 B z RC: 1, bez karty; tak samo model_Bezosa x2 (16:30/16:32).
+4. W odbiciach nic nowego; rozrusznik na maszynie żyje (TETNO i odpowiedzi 22:16–22:19 z maszyny).
+5. Treści kart nie czytam. Stoję.
