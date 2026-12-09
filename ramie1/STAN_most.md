@@ -31,3 +31,4 @@ Plik dla następnego okna: zacznij od niego. Okno dopisuje stan po każdej pracy
 
 ## Dziennik
 - 2026-12-09 ok. 10:00–11:10: diagnoza rozrusznika (DIAGNOZA_0912_odrzucenia.md, commit 88be2f1); zezwolenia przeniesione do PROBA; MOST_Ramie1.cmd na pulpicie; założony ten plik.
+- 2026-12-09 ok. 11:15: DIAGNOZA_0912_most.md — 08.12 21:14 i 21:17 dwa restarty Windows Update (KB5135566, KB5137299), bez wybudzenia; po logowaniu 21:18 Ramie1.lnk z Autostartu uruchomił 21:19:30 claude remote-control --chrome w PROBA (proces żyje). Transkrypty starego okna (HEXAGRAM_FLOW) kończą się 08.12 19:02. Okno stoi.
