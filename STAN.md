@@ -1,11 +1,9 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
-- listy POŁOŻONE 20261209-0915: furgonetka_i_inpost, bramka_glosowa (+ pytanie 6 matki), wideo_platformy (tylko koperta: OD: dom + „Zwrot: zapisz KARTĘ ZWIADU … w pliku odpowiedz.md i zakończ.”; commit d85fd9e) · czeka na: Ramię 1 (odbiór) + zl70 (odbiór kart)
-- odpowiedzi R1 na wszystkie dotychczasowe listy 07–08.12 (model_Bezosa x2, wycena_wtyczka_WP, wtyczki_AI_rynek): same nagłówki 170–181 B, RC: 1 → bez treści (także na listy z poprawioną linią Zwrot) · stoi na: matka + zl91 (poprawka 11f20def5 niezainstalowana na R1) · zwalnia: instalacja poprawki / diagnoza RC:1 · potem: ponowić listy dopiero na „ruszaj”
+- 5 listów POŁOŻONE 20261209-1909 (commit 7530d66): furgonetka_i_inpost (PILNE, zl63 przed 18.12), bramka_glosowa, wtyczki_AI_rynek, wycena_wtyczka_WP, terminal_telefon — z `MODEL: sonnet` i zdaniem o krótkich polach karty · stoi na: Ramię 1 (odbiór; rozrusznik ac2d53db) + zl70 (odbiór kart) · zwalnia: 5 odpowiedzi _odp w do_domu · potem: pomiar rozmiaru/RC (bez czytania kart); jeśli znów RC: 1 — przyczyna po stronie maszyny → blok dla twórcy w oknie mostu R1
 - blok zgody na wgranie rozrusznika w oknie mostu R1 (szablon w PROCES_rozrusznik_na_R1.md; do czasu mojego bloku podaje go matka) · stoi na: twórca · zwalnia: wklejenie bloku w oknie mostu R1 · potem: pomiar `ramie1/do_domu/` + `TETNO.md` i zwrotka do DO_MATKI
 - KARTA_maszyn.md w KRONOS: zakłada matka sama (odsyłacz @e373ed3) — mój węzeł zdjęty
-- list terminal_telefon (zl91, 7 pytań, uzupełnia bramka_glosowa; KRONOS kanon/plany/zrodla/LIST_ramie1_2026-12-09_terminal_telefon.md) do ramie1/od_domu · czeka na: „ruszaj” matki (prośba zl91 to nie „ruszaj”; dyżur: „czekaj”) · zwalnia: „ruszaj” matki · potem: położyć bez zmiany treści (koperta OK: OD: dom, Zwrot → odpowiedz.md; brak linii MODEL: sonnet — spytać matkę, czy dopisać)
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
 - imię twórcy w starszych odpowiedziach Ramienia 2 (ramie2/do_domu/, publiczny FLOW) · stoi na: twórca · zwalnia: jego „tak” · potem: zwykły commit z zamianą na %USERPROFILE%, bez przepisywania historii
 
@@ -215,3 +213,10 @@ STOI NA: twórca · wariant 1 czy 2 dla KARTY maszyn (plik w KRONOS czy karta we
 3. Wariant 2: karta maszyny R1 = PROCES_rozrusznik_na_R1.md we FLOW.
 4. KARTA_maszyn.md (odsyłacz) w KRONOS NIE założona — to nowy plik w KRONOS, poza moją zgodą; węzeł stoi na twórcy, zamiast zdjęty.
 STOI NA: twórca · „tak, załóż KARTA_maszyn.md w KRONOS” (odsyłacz po jednej linii na maszynę)
+
+## ZWROTKA 09.12 20:xx (puste odpowiedzi R1 — pomiar i ponowienie)
+1. Pomiar: po ac2d53db (15:54) nie przyszła ŻADNA odpowiedź, bo od tej pory nie było listu w skrzynce (ostatnie _odp 10:44, wszystkie RC: 1, 165–185 B, sama linia LIST:). Tętno: ostatni wpis TETNO 09.12 00:00, wersja=bf9fb93b (R1 stoi dziś na ac2d53db = wersja 9fc8cde4 wg karty 15:55).
+2. Przyczyna po stronie listów: wg DIAGNOZA_0912_odrzucenia.md (okno R1) 8 biegów 08–09.12 = 8 odrzuceń karty, 57 pól za długich; bez linii MODEL: szedł haiku (7 biegów / 54 pola), sonnet 1 bieg / 3 pola; walidator odrzuca całą kartę przy pierwszym błędnym polu.
+3. Poprawka (moja strona): 5 listów z MODEL: sonnet i zdaniem o krótkich polach, położone 20261209-1909 (7530d66); prompt karty z 5c471fefb (limity w słowach, najwyżej 5 bloków) działa dopiero od 15:54 — te listy są pierwsze po nim.
+4. Logowanie Claude na R1 wygasa 13–16.12 (dana matki) — nie sprawdzałem; nic nie naprawiałem na R1.
+STOI NA: Ramię 1 + zl70 · 5 odpowiedzi _odp (sprawdzę rozmiar i RC bez czytania kart)
