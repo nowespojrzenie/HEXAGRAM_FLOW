@@ -6,7 +6,7 @@ Stan: złożone 09.12 z tego, co faktycznie zadziałało (instalacje 06.12 → 0
 |---|------|-----------|--------------------|--------|-----------------|
 | 1 | Zmiana skryptu + tory | zl91 (KRONOS) | commit `narzedzia/rozruszniki/rozrusznik.ps1` + zwrotka w `ROZRUSZNIK_rece_pracowni_2811.md` z blobem i sha256 | tory w chmurze NIEURUCHOMIONE (brak pwsh) — wyjdą dopiero na R1 | NIEZMIERZONE |
 | 2 | Odbiór i zlecenie dowozu | matka | wiadomość „ruszaj” do ręki FLOW z sha commita KRONOS, blobem i sha256 | odcisk podany przez matkę | NIEZMIERZONE |
-| 3 | Dowóz do FLOW (droga A) | ręka FLOW | `git show <sha>:narzedzia/rozruszniki/rozrusznik.ps1 > plik`; `git hash-object plik`; `sha256sum plik`; kopia do `rozruszniki/rozrusznik.ps1`; commit `FLOW: rozrusznik.ps1 z KRONOS <sha> (blob <hash>)`; zwykły push `eksperyment/przeplyw` | odcisk zgodny PRZED i PO; inny = nie kłaść, linia do matki; w pliku brak imion i kluczy | kilka minut |
+| 3 | Dowóz do FLOW (droga A) | ręka FLOW | `git show <sha>:narzedzia/rozruszniki/rozrusznik.ps1 > plik`; `git hash-object plik`; `sha256sum plik`; kopia do `rozruszniki/rozrusznik.ps1`; commit `FLOW: rozrusznik.ps1 z KRONOS <sha> (blob <hash>)`; zwykły push `eksperyment/przeplyw` | blob (`git hash-object`) zgodny PRZED i PO; sha256 tylko z dopiskiem „LF”; inny = nie kłaść, linia do matki; w pliku brak imion i kluczy | kilka minut |
 | 4 | Zgoda: blok dla twórcy | okno prowadzące proces (nie matka) pisze blok; twórca wkleja go w oknie mostu R1, jednym blokiem | szablon niżej (pola `<sha>`, `<blob>`) | zdanie twórcy w oknie mostu R1 | NIEZMIERZONE |
 | 5 | Instalacja na R1 | okno R1 | osobny worktree na `origin/eksperyment/przeplyw`; `git hash-object rozruszniki/rozrusznik.ps1` i `rozruszniki/instaluj.ps1` (instaluj.ps1 = blob 5f52c4e98ad806517c5608e90b32b358d78f47ba); potem `powershell -NoProfile -ExecutionPolicy Bypass -File rozruszniki\instaluj.ps1 -Maszyna ramie1 -OdciskDomu SHA256:32dP45eSMmVSt/G/CGvcxl/P+MO3Nwj9xeTh/GSA2wc` | blob zgodny (inny = STOP + meldunek); instalator puszcza tory przed kopią, kopiuje tylko przy komplecie (07.12 był STOP przy 50/52) | 508 s (09.12 15:45–15:54) |
 | 6 | Meldunek | okno R1 | karta do `ramie1/do_domu/`: ostatnia linia instalatora `ZAINSTALOWANY: ramie1 · TORY: n/n` albo STOP z liniami ZLE; po pierwszym biegu z Harmonogramu linia `wersja=` z `TETNO.md` (TĘTNO raz na dobę, ok. 00:01) | n/n = liczba torów wersji | kilka minut |
@@ -17,6 +17,10 @@ Stan: złożone 09.12 z tego, co faktycznie zadziałało (instalacje 06.12 → 0
 Tak, zgadzam się na wgranie rozrusznika. Pobierz FLOW (origin/eksperyment/przeplyw), weź rozruszniki/rozrusznik.ps1 z commita <sha>, sprawdź git hash-object = <blob> i zainstaluj tą samą drogą co 07.12 (worktree + instaluj.ps1 -Maszyna ramie1). Jeśli blob się nie zgadza, stań i nic nie instaluj. Wynik (TORY n/n, wersja) zapisz do ramie1/do_domu/ i podaj tutaj.
 ```
 Pola: `<sha>` = commit FLOW z krokiem 3, `<blob>` = wynik `git hash-object` z kroku 3.
+
+## Pułapka (dana od zl91, 09.12; granica zatwierdzona przez matkę 17:25)
+- sha256 pliku z checkoutu LF różni się od sha256 na Windows (checkout CRLF): przykład ac2d53db — LF `4fea0d78…`, na R1 `9fc8cde4…` (to pokaże TETNO `wersja=`). W bloku zgody bramką jest BLOB (`git hash-object`), ten sam po obu stronach; sha256 podawać tylko z dopiskiem LF/CRLF.
+- Granica procesu: kroki 1–6a' (kod, tory, blob, list ODNOW Pracowni) prowadzi zl91 w `kanon/ksiegi/PROCES_rozrusznik.md`; kroki 3–4 i 7 tego pliku (FLOW `rozruszniki/` i JEDEN blok wgrania na R1 dla twórcy) — ręka FLOW. Pułapka 5 zl91 („jeden blob w bloku, pośrednich nie instalować”) przyjęta.
 
 ## Czego nie wolno
 - Instalować na R1 bez zdania twórcy wpisanego w oknie R1; ręka FLOW niczego na R1 nie instaluje ani nie zmienia (zmiany tam tylko po „tak” twórcy w oknie Ramienia).
