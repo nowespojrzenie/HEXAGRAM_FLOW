@@ -190,3 +190,10 @@ Sekcja „WĘZŁY W TOKU” założona na górze STAN.md (3 węzły: odpowiedzi 
 3. Odpowiedzi na listy z 21:14 (wycena_wtyczka_WP 22:19, wtyczki_AI_rynek 22:16): są, ale to 2-liniowe nagłówki 178–181 B z RC: 1, bez karty; tak samo model_Bezosa x2 (16:30/16:32).
 4. W odbiciach nic nowego; rozrusznik na maszynie żyje (TETNO i odpowiedzi 22:16–22:19 z maszyny).
 5. Treści kart nie czytam. Stoję.
+
+## ZWROTKA 09.12 (rozrusznik 2a6d04997 i 5c471fefb położone; karta próbna)
+1. FLOW 8b822d3 = KRONOS 2a6d04997, blob 6fd3bbf70d9ee97e4f094179a3b04dfef2695739.
+2. FLOW d8afc66 = KRONOS 5c471fefb (zl91 §24.23, prompt karty + tor T57), blob ac2d53dbb6f077c38ccc437d91df2cfe76def7f0.
+3. Z katalogu rozruszniki/ różni się między 980313409 (3017ae4), 2a6d04997 i 5c471fefb tylko rozrusznik.ps1 (instaluj.ps1, CZYTAJ.md, kolejka_puls.ps1, pracownia_start.ps1 bez zmian); 5c471fefb zmienia prompt karty zwiadu i dodaje tor T57 (56→57 torów).
+4. Karta próbna (ecd0cec, list 0942_furgonetka): NIE przeszła — odpowiedź 10:44, 184 B, RC: 1, sam nagłówek. Pozostałych 4 listów nie kładę.
+5. Instalacji nie ruszałem (zatwierdza twórca w oknie R1). Stoję.
