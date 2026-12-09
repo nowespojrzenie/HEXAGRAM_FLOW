@@ -3,6 +3,7 @@ PROCES: PROCES_rozrusznik_na_R1.md
 (stan 08.12; tylko to, co naprawdę otwarte)
 - listy POŁOŻONE 20261209-0915: furgonetka_i_inpost, bramka_glosowa (+ pytanie 6 matki), wideo_platformy (tylko koperta: OD: dom + „Zwrot: zapisz KARTĘ ZWIADU … w pliku odpowiedz.md i zakończ.”; commit d85fd9e) · czeka na: Ramię 1 (odbiór) + zl70 (odbiór kart)
 - odpowiedzi R1 na wszystkie dotychczasowe listy 07–08.12 (model_Bezosa x2, wycena_wtyczka_WP, wtyczki_AI_rynek): same nagłówki 170–181 B, RC: 1 → bez treści (także na listy z poprawioną linią Zwrot) · stoi na: matka + zl91 (poprawka 11f20def5 niezainstalowana na R1) · zwalnia: instalacja poprawki / diagnoza RC:1 · potem: ponowić listy dopiero na „ruszaj”
+- KARTA_maszyn.md w KRONOS (odsyłacz: R1 → FLOW PROCES_rozrusznik_na_R1.md @sha; Pracownia i Ramię 2 → [BRAK — właściciel: zl91]) · stoi na: twórca (nowy plik w KRONOS = zapis poza moją zgodą; wariant 2 matki — karta R1 we FLOW — wykonany) · zwalnia: jego słowo w oknie „tak, załóż KARTA_maszyn.md” · potem: jeden commit, linia DO_MATKI
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
 - imię twórcy w starszych odpowiedziach Ramienia 2 (ramie2/do_domu/, publiczny FLOW) · stoi na: twórca · zwalnia: jego „tak” · potem: zwykły commit z zamianą na %USERPROFILE%, bez przepisywania historii
 
@@ -205,3 +206,10 @@ Sekcja „WĘZŁY W TOKU” założona na górze STAN.md (3 węzły: odpowiedzi 
 3. Most R1 i czasy kroków 1, 2, 4: NIEZMIERZONE — wpisane jako luka; inne miejsca (ROZRUSZNIK_rece_pracowni §24.19, INSTALACJA_…7ea4dc45.md, karty w do_domu) wypisane jako źródła.
 4. Plik okna ma `PROCES:` w 1. linii; karta maszyny R1 = ten plik (jedno miejsce); KARTA_maszyn.md w KRONOS nadal czeka na słowo twórcy.
 STOI NA: twórca · wariant 1 czy 2 dla KARTY maszyn (plik w KRONOS czy karta we FLOW)
+
+## ZWROTKA 09.12 (popraw PROCES: luki a i b)
+1. (a) Most R1: start ze skrótu Autostartu `Ramie1.lnk`, katalog `%USERPROFILE%\Desktop\PROBA`; Harmonogram i Run bez wpisów (DIAGNOZA_0912_most.md, 1ace2b3) — wpisane do pliku procesu.
+2. (b) Krok „zgoda” ma wykonawcę (twórca w oknie mostu R1) i szablon bloku z polami <sha>, <blob>; blok pisze okno prowadzące proces.
+3. Wariant 2: karta maszyny R1 = PROCES_rozrusznik_na_R1.md we FLOW.
+4. KARTA_maszyn.md (odsyłacz) w KRONOS NIE założona — to nowy plik w KRONOS, poza moją zgodą; węzeł stoi na twórcy, zamiast zdjęty.
+STOI NA: twórca · „tak, załóż KARTA_maszyn.md w KRONOS” (odsyłacz po jednej linii na maszynę)
