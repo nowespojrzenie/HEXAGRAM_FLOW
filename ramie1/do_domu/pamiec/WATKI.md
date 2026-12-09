@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-06 23:38 · 20261206-2104_prawo_TCZK_zl99.md · PORZUCONY proba 3/3 · skrypt eb04421b
 - 2026-12-07 07:15 · 20261207-0611_allegro_stacja_zasilania.md · BLAD-MODELU proba 1/3 · skrypt eb04421b
 - 2026-12-07 07:25 · 20261207-0611_allegro_stacja_zasilania.md · BLAD-MODELU proba 2/3 · skrypt eb04421b
 - 2026-12-07 07:34 · 20261207-0611_allegro_stacja_zasilania.md · PORZUCONY proba 3/3 · skrypt eb04421b
@@ -24,3 +23,4 @@
 - 2026-12-09 10:18 · 20261209-0915_bramka_glosowa.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-09 10:20 · 20261209-0915_furgonetka_i_inpost.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-09 10:23 · 20261209-0915_wideo_platformy.md · ODPOWIEDZ karta-zla (rozmiar) · skrypt bf9fb93b
+- 2026-12-09 10:44 · 20261209-0942_furgonetka_i_inpost.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
