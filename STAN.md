@@ -1,3 +1,4 @@
+PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
 - listy POŁOŻONE 20261209-0915: furgonetka_i_inpost, bramka_glosowa (+ pytanie 6 matki), wideo_platformy (tylko koperta: OD: dom + „Zwrot: zapisz KARTĘ ZWIADU … w pliku odpowiedz.md i zakończ.”; commit d85fd9e) · czeka na: Ramię 1 (odbiór) + zl70 (odbiór kart)
@@ -197,3 +198,10 @@ Sekcja „WĘZŁY W TOKU” założona na górze STAN.md (3 węzły: odpowiedzi 
 3. Z katalogu rozruszniki/ różni się między 980313409 (3017ae4), 2a6d04997 i 5c471fefb tylko rozrusznik.ps1 (instaluj.ps1, CZYTAJ.md, kolejka_puls.ps1, pracownia_start.ps1 bez zmian); 5c471fefb zmienia prompt karty zwiadu i dodaje tor T57 (56→57 torów).
 4. Karta próbna (ecd0cec, list 0942_furgonetka): NIE przeszła — odpowiedź 10:44, 184 B, RC: 1, sam nagłówek. Pozostałych 4 listów nie kładę.
 5. Instalacji nie ruszałem (zatwierdza twórca w oknie R1). Stoję.
+
+## ZWROTKA 09.12 (proces: wgranie rozrusznika na R1)
+1. Proces nazwany: wgranie rozrusznika na Ramię 1 przez FLOW; złożony w JEDEN plik `PROCES_rozrusznik_na_R1.md` (7 kroków: wykonawca · komenda · bramka · czas).
+2. Tylko to, co zadziałało 06–09.12; „droga jak ostatnio” = KRONOS 5c471fefb → FLOW d8afc66 → instalacja 57/57 (09.12 15:45–15:54).
+3. Most R1 i czasy kroków 1, 2, 4: NIEZMIERZONE — wpisane jako luka; inne miejsca (ROZRUSZNIK_rece_pracowni §24.19, INSTALACJA_…7ea4dc45.md, karty w do_domu) wypisane jako źródła.
+4. Plik okna ma `PROCES:` w 1. linii; karta maszyny R1 = ten plik (jedno miejsce); KARTA_maszyn.md w KRONOS nadal czeka na słowo twórcy.
+STOI NA: twórca · wariant 1 czy 2 dla KARTY maszyn (plik w KRONOS czy karta we FLOW)
