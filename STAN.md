@@ -1,7 +1,8 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
-- 5 listów POŁOŻONE 20261209-1909 (commit 7530d66): furgonetka_i_inpost (PILNE, zl63 przed 18.12), bramka_glosowa, wtyczki_AI_rynek, wycena_wtyczka_WP, terminal_telefon — z `MODEL: sonnet` i zdaniem o krótkich polach karty · stoi na: Ramię 1 (odbiór; rozrusznik ac2d53db) + zl70 (odbiór kart) · zwalnia: 5 odpowiedzi _odp w do_domu · potem: pomiar rozmiaru/RC (bez czytania kart); jeśli znów RC: 1 — przyczyna po stronie maszyny → blok dla twórcy w oknie mostu R1
+- 7 listów u R1: pięć z 19:09 (furgonetka_i_inpost PILNE, bramka_glosowa, wtyczki_AI_rynek, wycena_wtyczka_WP, terminal_telefon) + dwa z 20261209-2006 (326049d: bielik_v32 zl91, photocraft_wersje zl109) · stoi na: Ramię 1 (kolejka; LIMIT 6/h — siódmy list może czekać do pełnej godziny) · zwalnia: pozostałe _odp w do_domu · potem: pomiar rozmiaru/RC bez czytania kart; zwrotka do matki przy kompletnych odpowiedziach
+  stan 20:06: odpowiedzi z kartą (1. linia `zrodlo:`, 1,8–2,2 KB): bramka_glosowa, terminal_telefon, wtyczki_AI_rynek; PUSTA (RC: 1, 175 B): wycena_wtyczka_WP; jeszcze brak: furgonetka_i_inpost, bielik_v32, photocraft_wersje
 - blok zgody na wgranie rozrusznika w oknie mostu R1 (szablon w PROCES_rozrusznik_na_R1.md; do czasu mojego bloku podaje go matka) · stoi na: twórca · zwalnia: wklejenie bloku w oknie mostu R1 · potem: pomiar `ramie1/do_domu/` + `TETNO.md` i zwrotka do DO_MATKI
 - KARTA_maszyn.md w KRONOS: zakłada matka sama (odsyłacz @e373ed3) — mój węzeł zdjęty
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
