@@ -29,9 +29,9 @@ twierdzenie: dpi liczone dla każdego kadru przed oddaniem
 liczba: 300 dpi
 status: ZE ŹRÓDŁA PIERWOTNEGO
 zrodlo: skill kadrowanie, pomiar z próby 1
-cytat: źródła 400 px dały kadry 38-93 dpi; kadr 02_B bierze 45% szerokości i na 300 dpi potrzebuje oryginału szerokości ok. 2650 px
+cytat: źródła 400 px dały kadry 38-92 dpi; kadr 02_B bierze 45% szerokości i na 300 dpi potrzebuje oryginału szerokości ok. 2650 px
 twierdzenie: małe źródła nadają się tylko do oceny na ekranie
-liczba: 38-93 dpi
+liczba: 38-92 dpi
 status: ZE ŹRÓDŁA PIERWOTNEGO
 zrodlo: skill kadrowanie, narzędzie, BLOKADA i ŚMIERĆ
 cytat: PhotoCraft CLI, image.crop; BLOKADA: próba 1, 17 kadrów, słowo twórcy; ŚMIERĆ (propozycja): 60 dni bez użycia albo ponad połowa kadrów odrzucona w rundzie
