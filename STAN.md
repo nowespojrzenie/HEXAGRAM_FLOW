@@ -1,7 +1,7 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
-- furgonetka_i_inpost (PILNE, zl63 przed 18.12) PONOWIONA 20261210-0708 (bf59498), pierwsza w kolejce; po niej bielik_v32_gguf (zl91) 20261210-0709 (e7b4742) · stoi na: Ramię 1 (odpowiedzi _odp) · zwalnia: karty w do_domu · potem: zwrotka do matki dopiero po kartach; wycena_wtyczka_WP NIE ponawiać (zl93 skraca list, czekam na nową kopertę)
+- w kolejce R1: furgonetka_i_inpost (PILNE, ponowiona 10.12 07:08), nowa wycena_wtyczka_WP (zl93, 20261210-0808, 80ac4c4); bielik_v32_gguf wróciła 08:09 z kartą (1,2 KB) · stoi na: Ramię 1 (odpowiedzi _odp) · zwalnia: karty w do_domu · potem: zwrotka do matki po kartach
 - odpowiedzi R1 z 09.12: karty wróciły (1. linia `zrodlo:`): bramka_glosowa, terminal_telefon, wtyczki_AI_rynek, bielik_v32, photocraft_wersje; pusta: wycena_wtyczka_WP (RC: 1) · odbiera zl70
 - blok zgody na wgranie rozrusznika w oknie mostu R1 (szablon w PROCES_rozrusznik_na_R1.md; do czasu mojego bloku podaje go matka) · stoi na: twórca · zwalnia: wklejenie bloku w oknie mostu R1 · potem: pomiar `ramie1/do_domu/` + `TETNO.md` i zwrotka do DO_MATKI
 - KARTA_maszyn.md w KRONOS: zakłada matka sama (odsyłacz @e373ed3) — mój węzeł zdjęty
