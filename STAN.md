@@ -1,9 +1,8 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
-- furgonetka_i_inpost (PILNE, zl63 przed 18.12): list z 19:09 pobrany ze skrzynki (od_domu puste), a odpowiedzi brak do 10.12 06:08 — wróciły wszystkie pozostałe (bramka, terminal, wtyczki 20:12–20:16; bielik 21:08, photocraft 21:10); TETNO 10.12 00:01 wersja=9fc8cde4 biegi=1193 listy=10 · stoi na: matka · decyzja czy ponowić (rekomendacja: ponowić jeszcze raz, ta sama koperta) · zwalnia: jej „ruszaj” · potem: nowa nazwa z godziną, MODEL: sonnet, zdanie o krótkich polach
+- furgonetka_i_inpost (PILNE, zl63 przed 18.12) PONOWIONA 20261210-0708 (bf59498), pierwsza w kolejce; po niej bielik_v32_gguf (zl91) 20261210-0709 (e7b4742) · stoi na: Ramię 1 (odpowiedzi _odp) · zwalnia: karty w do_domu · potem: zwrotka do matki dopiero po kartach; wycena_wtyczka_WP NIE ponawiać (zl93 skraca list, czekam na nową kopertę)
 - odpowiedzi R1 z 09.12: karty wróciły (1. linia `zrodlo:`): bramka_glosowa, terminal_telefon, wtyczki_AI_rynek, bielik_v32, photocraft_wersje; pusta: wycena_wtyczka_WP (RC: 1) · odbiera zl70
-- list bielik_v32_gguf (zl91, 3 pytania, MODEL: sonnet; KRONOS kanon/plany/zrodla/LIST_ramie1_2026-12-09_bielik_v32_gguf.md) · czeka na: „ruszaj” matki dla tego okna (linia zl91 go nie cytuje; „bez pośpiechu, po furgonetce”) · zwalnia: jej „ruszaj” · potem: położyć bez zmiany treści po furgonetce
 - blok zgody na wgranie rozrusznika w oknie mostu R1 (szablon w PROCES_rozrusznik_na_R1.md; do czasu mojego bloku podaje go matka) · stoi na: twórca · zwalnia: wklejenie bloku w oknie mostu R1 · potem: pomiar `ramie1/do_domu/` + `TETNO.md` i zwrotka do DO_MATKI
 - KARTA_maszyn.md w KRONOS: zakłada matka sama (odsyłacz @e373ed3) — mój węzeł zdjęty
 - zgoda dla Ramienia 2 (klon domu, PATH .local\bin, klucz tylko do odczytu; w KARCIE ramie2 Write(odpowiedz.md) → Edit(odpowiedz.md)) · stoi na: twórca · zwalnia: zdanie zgody wpisane w oknie · potem: zmienić KARTĘ ramie2 i położyć listy według tej zgody
