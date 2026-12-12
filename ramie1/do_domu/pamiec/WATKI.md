@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-07 20:32 · 20261207-1849_model_Bezosa_uzupelnienie.md · PORZUCONY proba 3/3 · skrypt 324cdffa
 - 2026-12-08 16:30 · 20261208-1528_model_Bezosa.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-08 16:32 · 20261208-1528_model_Bezosa_uzupelnienie.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-08 22:16 · 20261208-2114_wtyczki_AI_rynek.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
@@ -24,3 +23,4 @@
 - 2026-12-11 07:10 · 20261211-0608_vps_serwery_ai.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-12 08:46 · 20261212-0744_dml_struktura_repo.md · ODPOWIEDZ karta-zla (dlugosc:nie znaleziono) · skrypt 9fc8cde4
 - 2026-12-12 10:09 · 20261212-0908_dml_struktura_repo_v2.md · ODPOWIEDZ · skrypt 9fc8cde4
+- 2026-12-12 12:10 · 20261212-1108_dml_poziomy_widocznosci.md · ODPOWIEDZ · skrypt 9fc8cde4
