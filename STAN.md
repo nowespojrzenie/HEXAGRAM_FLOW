@@ -1,7 +1,7 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
 (stan 08.12; tylko to, co naprawdę otwarte)
-- list dml_struktura_repo (zl70; ruszaj matki 12.12 08:45) POŁOŻONY 20261212-0744 (1e7b46b) · stoi na: Ramię 1 (odpowiedź _odp) · zwalnia: karta w do_domu · potem: zwrotka pod linią zl70 w DO_MATKI po karcie
+- dml_struktura_repo (zl70): odpowiedź R1 12.12 08:46 PUSTA (185 B, RC: 1, CZAS 65 s, sama linia LIST:) · stoi na: matka + zl91 (diagnoza RC:1 — czy limit pól, czy inna przyczyna) · zwalnia: diagnoza i „ruszaj” na ponowienie · potem: ponowić z poprawioną kopertą, nic nie zmieniam sam
 - furgonetka_i_inpost (PILNE, zl63 przed 18.12): ponowiona 10.12 07:08, a odpowiedzi znów BRAK (24 h; drugi raz zniknęła, wszystkie inne listy odpowiadają: bielik_gguf 08:09, wycena 09:10 z kartą); nowy list vps_serwery_ai (zl70) położony 20261211-0608 (9b80a38) · stoi na: matka + zl63 (decyzja, czy dzielić list na dwa krótsze: A Furgonetka p.1–4+9, B InPost p.5–8+10–11) · zwalnia: jej odpowiedź w DO_MATKI · potem: położyć dwa listy bez zmiany treści pytań
 - odpowiedzi R1 z 09.12: karty wróciły (1. linia `zrodlo:`): bramka_glosowa, terminal_telefon, wtyczki_AI_rynek, bielik_v32, photocraft_wersje; pusta: wycena_wtyczka_WP (RC: 1) · odbiera zl70
 - blok zgody na wgranie rozrusznika w oknie mostu R1 (szablon w PROCES_rozrusznik_na_R1.md; do czasu mojego bloku podaje go matka) · stoi na: twórca · zwalnia: wklejenie bloku w oknie mostu R1 · potem: pomiar `ramie1/do_domu/` + `TETNO.md` i zwrotka do DO_MATKI
