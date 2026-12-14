@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-12 10:09 · 20261212-0908_dml_struktura_repo_v2.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-12 12:10 · 20261212-1108_dml_poziomy_widocznosci.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 10:37 · 20261214-0935_nazwy_miodu_etykieta.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 11:12 · 20261214-1010_miod_A_przepis.md · ODPOWIEDZ · skrypt 9fc8cde4
@@ -24,3 +23,4 @@
 - 2026-12-14 17:17 · 20261214-1615_skrzynia_K1_kistenberg.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 18:11 · 20261214-1709_skrzynia_K2_kontakt_i_karta.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 19:40 · 20261214-1838_M1_kontakt_inspekcji.md · ODPOWIEDZ · skrypt 9fc8cde4
+- 2026-12-14 20:16 · 20261214-1913_M2_inpost_woocommerce.md · ODPOWIEDZ · skrypt 9fc8cde4
