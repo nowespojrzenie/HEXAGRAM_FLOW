@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-09 10:44 · 20261209-0942_furgonetka_i_inpost.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-09 20:12 · 20261209-1909_bramka_glosowa.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-09 20:14 · 20261209-1909_terminal_telefon.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-09 20:16 · 20261209-1909_wtyczki_AI_rynek.md · ODPOWIEDZ · skrypt 9fc8cde4
@@ -24,3 +23,4 @@
 - 2026-12-14 12:11 · 20261214-1110_miod_D_pelny_przepis.md · ODPOWIEDZ karta-zla (brak:zrodlo) · skrypt 9fc8cde4
 - 2026-12-14 12:14 · 20261214-1111_miod_E_urzad_wasko.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 13:10 · 20261214-1208_miod_D1_par2_pkt1b.md · ODPOWIEDZ · skrypt 9fc8cde4
+- 2026-12-14 13:11 · 20261214-1209_miod_D2_par3.md · ODPOWIEDZ · skrypt 9fc8cde4
