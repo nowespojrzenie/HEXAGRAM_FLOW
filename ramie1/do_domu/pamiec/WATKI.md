@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-08 16:30 · 20261208-1528_model_Bezosa.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-08 16:32 · 20261208-1528_model_Bezosa_uzupelnienie.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-08 22:16 · 20261208-2114_wtyczki_AI_rynek.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
 - 2026-12-08 22:19 · 20261208-2114_wycena_wtyczka_WP.md · ODPOWIEDZ karta-zla (dlugosc:twierdzenie) · skrypt bf9fb93b
@@ -24,3 +23,4 @@
 - 2026-12-12 08:46 · 20261212-0744_dml_struktura_repo.md · ODPOWIEDZ karta-zla (dlugosc:nie znaleziono) · skrypt 9fc8cde4
 - 2026-12-12 10:09 · 20261212-0908_dml_struktura_repo_v2.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-12 12:10 · 20261212-1108_dml_poziomy_widocznosci.md · ODPOWIEDZ · skrypt 9fc8cde4
+- 2026-12-14 10:37 · 20261214-0935_nazwy_miodu_etykieta.md · ODPOWIEDZ · skrypt 9fc8cde4
