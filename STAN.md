@@ -1,6 +1,6 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
-- skrzynia K1 (kistenberg KHVWM, 5 wpisów) · list 20261214-1615 POŁOŻONY (fe1bd11) · stoi na: Ramię 1 (karta K1; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
+- skrzynia: K1 wróciła tylko ze strony głównej (wg Matki) · K2 (20261214-1709, kontakt + karta KHVWM) POŁOŻONY (d899ff0) · stoi na: Ramię 1 (karta K2; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
 (stan 08.12; tylko to, co naprawdę otwarte)
 - dml_struktura_repo_v2: karta wróciła 12.12 10:09 (1,6 KB, sito OK wg zl70) · zamknięty. Nowy: dml_poziomy_widocznosci (zl70, DML nr 2) POŁOŻONY 20261212-1108 (b34f57b) · stoi na: Ramię 1 (odpowiedź _odp) · zwalnia: karta w do_domu · potem: gdy pusta — nie ponawiam, linia do matki z RC i rozmiarem
 - furgonetka_i_inpost (PILNE, zl63 przed 18.12): ponowiona 10.12 07:08, a odpowiedzi znów BRAK (24 h; drugi raz zniknęła, wszystkie inne listy odpowiadają: bielik_gguf 08:09, wycena 09:10 z kartą); nowy list vps_serwery_ai (zl70) położony 20261211-0608 (9b80a38) · stoi na: matka + zl63 (decyzja, czy dzielić list na dwa krótsze: A Furgonetka p.1–4+9, B InPost p.5–8+10–11) · zwalnia: jej odpowiedź w DO_MATKI · potem: położyć dwa listy bez zmiany treści pytań
