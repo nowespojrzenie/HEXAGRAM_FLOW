@@ -4,7 +4,6 @@
 <!-- PONIZEJ PISZE TYLKO ROZRUSZNIK (po kazdym liscie). Recznie: tylko nad ta linia. -->
 
 ## OSTATNIE LISTY I CZYNY (ogon 20)
-- 2026-12-09 20:18 · 20261209-1909_wycena_wtyczka_WP.md · ODPOWIEDZ karta-zla (dlugosc:liczba) · skrypt 9fc8cde4
 - 2026-12-09 21:08 · 20261209-2006_bielik_v32.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-09 21:10 · 20261209-2006_photocraft_wersje.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-10 08:09 · 20261210-0709_bielik_v32_gguf.md · ODPOWIEDZ · skrypt 9fc8cde4
@@ -24,3 +23,4 @@
 - 2026-12-14 13:25 · 20261214-1223_miod_F_adresy_plikow.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 13:27 · 20261214-1224_miod_G_metody_badania.md · ODPOWIEDZ · skrypt 9fc8cde4
 - 2026-12-14 14:11 · 20261214-1311_miod_F1_pdf_adres.md · ODPOWIEDZ · skrypt 9fc8cde4
+- 2026-12-14 14:13 · 20261214-1312_miod_F2_dzu_2025_1741.md · ODPOWIEDZ · skrypt 9fc8cde4
