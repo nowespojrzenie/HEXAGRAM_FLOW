@@ -1,5 +1,6 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
+- butelki Tragar/Bordolese (3 pytania, zlecenie Matki 18.12) · list 20261218-1808 POŁOŻONY (47067b4) bez zmian treści · stoi na: Ramię 1 (karta; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
 - skrzynia: K1 wróciła tylko ze strony głównej (wg Matki) · K2 (20261214-1709, kontakt + karta KHVWM) POŁOŻONY (d899ff0) · stoi na: Ramię 1 (karta K2; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
 - M1 kontakt inspekcji jakości handlowej · list 20261214-1838 POŁOŻONY (998ffa0) · stoi na: Ramię 1 (karta M1; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
 - M2 wtyczka InPost/WooCommerce · list 20261214-1913 POŁOŻONY (bfed0fe) · stoi na: Ramię 1 (karta M2; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
