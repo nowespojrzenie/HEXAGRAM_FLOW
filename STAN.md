@@ -1,5 +1,6 @@
 PROCES: PROCES_rozrusznik_na_R1.md
 ## WĘZŁY W TOKU
+- listy a–d (budowa strony, strona dla człowieka i agenta, reklama usług zdrowotnych, skille wideo) · POŁOŻONE 23.12 21:26–21:29 (82fdffd) bez zmian treści · UWAGA: butelki (18.12 18:08) i ceny odbitek (19.12 18:12) NIE odebrane przez rozrusznik od 5 i 4 dni; ostatnie odebrane: S2 15.12 · stoi na: Ramię 1 (rozrusznik/logowanie — do sprawdzenia przez twórcę lub zl91) · potem: zwrotka po pojawieniu się kart
 - ceny odbitek 10×15 (400 szt.) · list 20261219-1812 POŁOŻONY (c871c69) · stoi na: Ramię 1 (karta; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
 - butelki Tragar/Bordolese (3 pytania, zlecenie Matki 18.12) · list 20261218-1808 POŁOŻONY (47067b4) bez zmian treści · stoi na: Ramię 1 (karta; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
 - skrzynia: K1 wróciła tylko ze strony głównej (wg Matki) · K2 (20261214-1709, kontakt + karta KHVWM) POŁOŻONY (d899ff0) · stoi na: Ramię 1 (karta K2; kart nie czytam) · zwalnia: karta w do_domu · potem: zwrotka z rozmiarem i RC
